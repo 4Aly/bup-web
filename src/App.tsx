@@ -4,6 +4,7 @@ import Home from "./Home";
 import Legal from "./Legal";
 import Header from "./Header";
 import Footer from "./Footer";
+import { track } from "./stats";
 
 function ScrollTo() {
   const { pathname, hash } = useLocation();
@@ -17,6 +18,19 @@ function ScrollTo() {
     }
     window.scrollTo({ top: 0, behavior: "auto" });
   }, [pathname, hash]);
+  return null;
+}
+
+function Count() {
+  const { pathname } = useLocation();
+  useEffect(() => track("page_view", pathname), [pathname]);
+  useEffect(() => {
+    const click = (e: MouseEvent) => {
+      if ((e.target as Element).closest?.('a[href^="https://buy.polar.sh/"]')) track("subscribe_click");
+    };
+    document.addEventListener("click", click);
+    return () => document.removeEventListener("click", click);
+  }, []);
   return null;
 }
 
@@ -43,6 +57,7 @@ export default function App() {
   return (
     <BrowserRouter>
       <ScrollTo />
+      <Count />
       <Reveal />
       <Header />
       <main id="main" className="wrap">
