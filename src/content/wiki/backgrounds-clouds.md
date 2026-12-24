@@ -16,7 +16,7 @@ Click a colour under **Background color**, or choose **Pick any color**. The stu
 
 ## Use your own picture
 
-Choose **My own picture**, then move it with **Position, left to right**, **Position, top to bottom** and **Size**.
+Choose **My own picture**, then move it with **Position, left to right**, **Position, top to bottom** and **Size**. At size 1 the picture fills the frame. Below 1 it gets smaller, and a blurred copy of it fills the space around it.
 
 **Light from the background** lets the colours of your picture fall on the build, so both fit together. Set it to 0 to keep the look's own light. It works with your own colour too.
 

@@ -16,7 +16,7 @@ In Advanced, the **Camera** tab has a slider for everything. Click a number to t
 | --- | --- |
 | **Direction around build** | Which side you see, from 0 to 360 |
 | **Camera height angle** | 0 is level, 90 looks straight down, below 0 looks up |
-| **Zoom** | How large the build is in the picture |
+| **Zoom** | How close the camera is, up to 10. Close up it can go in through openings, but walls stop it |
 | **Lens field of view** | Low makes the build look large and flat, high looks closer and more dramatic |
 | **Move camera** | Shifts the build left, right, up or down, for example to leave room for text |
 | **Tilt the horizon** | Leans the picture to one side |
