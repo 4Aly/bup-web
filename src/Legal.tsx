@@ -4,6 +4,7 @@ import { marked } from "marked";
 import privacy from "./content/legal/privacy.md?raw";
 import terms from "./content/legal/terms.md?raw";
 import eula from "./content/legal/eula.md?raw";
+import credits from "./content/credits.json";
 import legal from "./content/legal.json";
 
 const DOCS: Record<string, string> = { privacy, terms, eula };
@@ -31,6 +32,11 @@ function Credits() {
           </a>
         ))}
       </div>
+
+      <h2>Builds</h2>
+      <p className="muted">
+        {credits.builds.join(", ").replace(/, ([^,]*)$/, " and $1")} are builds by <a className="text-zinc-50 underline decoration-brand underline-offset-4" href={credits.url} target="_blank" rel="noreferrer">{credits.name}</a>, shown in renders and screenshots on this site.
+      </p>
 
       <h2>Block textures</h2>
       <p className="muted">Block textures on this site come from the palettes listed above. They belong to Mojang Studios.</p>

@@ -18,7 +18,6 @@ export default function Pricing() {
   return (
     <div ref={root} className="grid gap-10">
       <div className="grid gap-3">
-        <p className="text-sm font-medium text-brand">{pricing.eyebrow}</p>
         <h2 className="max-w-xl text-3xl font-semibold tracking-[-0.03em] sm:text-4xl">{pricing.title}</h2>
         <p className="max-w-lg text-zinc-400">{pricing.text}</p>
       </div>
@@ -39,7 +38,7 @@ export default function Pricing() {
                 const href = p.href || settings.app.path;
                 const internal = href.startsWith("#") || href.startsWith("/");
                 return (
-                  <Button asChild variant={p.recommended ? "default" : "outline"} className="w-full">
+                  <Button asChild variant={p.recommended ? "brand" : "outline"} className="w-full">
                     <a href={href} {...(internal ? {} : { target: "_blank", rel: "noreferrer" })}>{p.cta}<ArrowRight className="size-4" /></a>
                   </Button>
                 );

@@ -1,32 +1,32 @@
 {
   "eyebrow": "Pricing",
   "title": "Start free. Upgrade when you're ready to export.",
-  "text": "Try every tool with free previews. Subscribe when you want to save final, full-quality renders.",
+  "text": "Try every tool with free previews. Subscribe when you want to save final renders.",
   "plans": [
     {
       "name": "Free",
-      "text": "Explore every tool and preview your renders.",
+      "text": "Try every tool and preview your renders.",
       "price": "$0",
       "period": "",
       "features": [
-        "Every tool unlocked",
-        "Live preview of any render",
-        "Palette swapper and blueprint converter",
-        "Your own schematics and textures"
+        "Unlimited previews and 8 angles",
+        "All 12 looks and every setting",
+        "Palette swapper with 27 themes",
+        "Blueprint converter"
       ],
       "cta": "Open BUP",
       "href": "/app/"
     },
     {
       "name": "Pro",
-      "text": "Unlock final, full-quality exports and branding.",
+      "text": "Save finished renders for your store.",
       "price": "$5",
       "period": "/ month",
       "features": [
         "Everything in Free",
-        "Save final renders as PNG, any size",
-        "Branded thumbnails and backgrounds",
-        "Nothing to install, just your licence key",
+        "Final renders up to 4096 × 4096",
+        "Render a whole list at once",
+        "Save your title, logo and text on pictures",
         "Cancel anytime"
       ],
       "cta": "Subscribe",

@@ -1,10 +1,12 @@
-import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
-import { useEffect } from "react";
+import { BrowserRouter, Navigate, Route, Routes, useLocation } from "react-router-dom";
+import { lazy, Suspense, useEffect } from "react";
 import Home from "./Home";
 import Legal from "./Legal";
 import Header from "./Header";
 import Footer from "./Footer";
 import { track } from "./stats";
+
+const Wiki = lazy(() => import("./Wiki"));
 
 function ScrollTo() {
   const { pathname, hash } = useLocation();
@@ -16,7 +18,7 @@ function ScrollTo() {
         return;
       }
     }
-    window.scrollTo({ top: 0, behavior: "auto" });
+    window.scrollTo({ top: 0, behavior: "instant" });
   }, [pathname, hash]);
   return null;
 }
@@ -65,6 +67,9 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/legal" element={<Legal />} />
           <Route path="/legal/:slug" element={<Legal />} />
+          <Route path="/wiki" element={<Suspense fallback={<div className="min-h-screen" />}><Wiki /></Suspense>} />
+          <Route path="/wiki/:slug" element={<Suspense fallback={<div className="min-h-screen" />}><Wiki /></Suspense>} />
+          <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
       <Footer />

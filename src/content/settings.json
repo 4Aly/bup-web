@@ -1,7 +1,7 @@
 {
   "name": "BUP",
   "full": "Builders Utility Program",
-  "tagline": "Render your Minecraft builds like a trailer.",
+  "tagline": "Renders and block swapping for commercial Minecraft builders.",
   "contact": [
     {
       "label": "Discord",
@@ -11,8 +11,8 @@
   ],
   "app": {
     "path": "/app/",
-    "note": "Chrome or Edge · nothing to install"
+    "note": "Nothing to install"
   },
   "url": "https://builders-utility.online",
-  "description": "BUP, the Builders Utility Program. A web app that turns your Minecraft builds into cinematic renders, with a growing toolbox of tools made for builders."
+  "description": "BUP is a web app for commercial Minecraft builders. Render resource covers, swap a whole build to a new theme and convert blueprints, right in your browser."
 }

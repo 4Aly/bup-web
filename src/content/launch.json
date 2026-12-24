@@ -1,12 +1,14 @@
 {
   "eyebrow": "Get started",
-  "title": "Open it and start rendering.",
-  "text": "BUP runs in your browser, so there is nothing to download or install. Previews are always free; a subscription unlocks final renders and branding.",
-  "requirements": [
-    "An up-to-date Chrome or Edge on a computer",
-    "Hardware acceleration turned on in the browser. BUP shows you how if it's off",
-    "Your own copy of Minecraft: Java Edition, so BUP can read its textures",
-    "A dedicated graphics card is recommended for the fastest renders"
+  "title": "Your first render in three steps.",
+  "steps": [
+    { "title": "Add your build", "text": "Drop in a .schem, .litematic, .nbt, .schematic or Axiom .bp file." },
+    { "title": "Pick a look", "text": "Choose the light, the background and the angle. The preview follows along." },
+    { "title": "Hit render", "text": "The finished picture downloads to your device, at the size you need." }
   ],
-  "note": "Your schematics and textures are opened by your own browser and are never uploaded."
+  "requirements": [
+    "An up-to-date Chrome or Edge, or a phone with Android 12 or iOS 26 and newer",
+    "Your own Minecraft: Java Edition .jar for the block textures",
+    "A dedicated graphics card for the fastest renders"
+  ]
 }

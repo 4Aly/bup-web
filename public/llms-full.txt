@@ -1,13 +1,886 @@
 # BUP (Builders Utility Program)
 
-Render your Minecraft builds like a trailer.
+Renders and block swapping for commercial Minecraft builders.
 
 BUP is an independent project and not an official Minecraft product.
 
 ## Plans
 
-- Free: $0. Explore every tool and preview your renders. Includes every tool unlocked, live preview of any render, palette swapper and blueprint converter, your own schematics and textures.
-- Pro: $5 / month. Unlock final, full-quality exports and branding. Includes everything in free, save final renders as png, any size, branded thumbnails and backgrounds, nothing to install, just your licence key, cancel anytime.
+- Free: $0. Try every tool and preview your renders. Includes unlimited previews and 8 angles, all 12 looks and every setting, palette swapper with 27 themes, blueprint converter.
+- Pro: $5 / month. Save finished renders for your store. Includes everything in free, final renders up to 4096 × 4096, render a whole list at once, save your title, logo and text on pictures, cancel anytime.
+
+---
+
+# Your first render
+
+From a schematic to a finished picture in five steps.
+
+You need three things: a schematic of your build, your Minecraft .jar, and an up-to-date Chrome or Edge. There is nothing to install.
+
+### Steps
+
+1. **Open BUP.** Go to [the app](/app/). If a message says your graphics card is off, follow [these steps](/wiki/graphics-card) first.
+2. **Choose your Minecraft .jar.** Open **Settings** and press the folder button next to **Minecraft .jar**. It is usually in `.minecraft/versions`. [Can't find it?](/wiki/minecraft-jar)
+3. **Add your build.** Open **Renderer** and press **Add files**, or drop the schematic on the panel. BUP opens `.schem`, `.litematic`, `.nbt`, `.schematic` and `.bp` files.
+4. **Pick a look and press Preview.** Drag on the picture to turn the build and scroll to zoom. After that, the picture follows every change you make.
+5. **Press Render.** The finished picture downloads by itself and also appears in **Render history**.
+
+
+> Previews are free. Saving the final render needs [Pro](/wiki/subscription).
+
+### Good to know
+
+- The first preview of a build takes longest, because BUP has to read the schematic. After that it is much quicker.
+- BUP remembers your .jar, your builds and your settings in this browser, so you only set it up once.
+
+### What next
+
+- [Try the 12 looks](/wiki/looks)
+- [Make a resource cover image](/wiki/resource-cover)
+- [Change the blocks of the build](/wiki/palette-swapper)
+
+---
+
+# Find your Minecraft .jar
+
+Where the game file is that BUP reads block textures from.
+
+BUP reads block textures from your own copy of Minecraft: Java Edition. It needs the game's .jar file, not a mod, a server or an installer.
+
+### On Windows
+
+1. Press `Windows` + `R`, type `%appdata%\.minecraft\versions` and press Enter.
+2. Open the folder of the version you play, for example `1.21.8`.
+3. Choose the file with the same name that ends in `.jar`, for example `1.21.8.jar`.
+
+### On a Mac
+
+1. In Finder, press `Shift` + `Command` + `G`.
+2. Enter `~/Library/Application Support/minecraft/versions` and press Enter.
+3. Open a version folder and choose its `.jar`.
+
+### On Linux
+
+Look in `~/.minecraft/versions`, then open a version folder and choose its `.jar`.
+
+### Add it to BUP
+
+Open **Settings** in the app and press the folder button next to **Minecraft .jar**.
+
+
+> Choose the newest version you have. An older .jar doesn't include newer blocks, so those would have no texture.
+
+### If the folder is missing or empty
+
+- Start that version once in the Minecraft Launcher. The launcher downloads the .jar the first time you play.
+- Other launchers keep their files somewhere else. Look for a folder called `versions` or `libraries` inside the launcher's own folder.
+- Folders with `fabric`, `forge` or `optifine` in their name often have no usable .jar. Choose a normal version instead.
+
+### Resource packs
+
+If you want your own textures, add the pack under **Resource pack (optional)**, as a .zip or a folder. BUP uses the pack first and takes everything else from the .jar.
+
+Your .jar and your pack are opened by your browser and are never uploaded.
+
+---
+
+# Set up your graphics card
+
+Turn on hardware acceleration and use the faster card in a laptop.
+
+BUP makes pictures with your own graphics card, through your browser. If the browser isn't allowed to use the card, BUP tells you when it opens.
+
+### Turn on hardware acceleration
+
+#### Chrome
+
+1. Copy `chrome://settings/system` into a new tab and press Enter.
+2. Turn on **Use graphics acceleration when available**.
+3. Click **Relaunch** next to it. Chrome reopens your tabs.
+
+#### Edge
+
+1. Copy `edge://settings/system/manageSystem` into a new tab and press Enter.
+2. Turn on **Use graphics acceleration when available**.
+3. Click **Restart** next to it. Edge reopens your tabs.
+
+#### Brave
+
+1. Copy `brave://settings/system` into a new tab and press Enter.
+2. Turn on **Use graphics acceleration when available**.
+3. Click **Relaunch** next to it.
+
+#### Opera
+
+1. Copy `opera://settings/system` into a new tab and press Enter.
+2. Turn on hardware acceleration.
+3. Close every Opera window, then open BUP again.
+
+#### Firefox
+
+1. Copy `about:preferences#general` into a new tab and press Enter.
+2. Scroll down to **Performance** and untick **Use recommended performance settings**.
+3. Tick **Use hardware acceleration when available**.
+4. Close every Firefox window, then open BUP again.
+
+> Some versions call it "hardware acceleration" and others "graphics acceleration". It is the same setting.
+
+### Use the faster card in a laptop
+
+Many laptops have two cards: a slow one inside the processor and a fast NVIDIA or AMD one. Windows decides which one your browser gets.
+
+1. Open Windows **Settings**, then **System**, **Display**, **Graphics**.
+2. Find your browser in the list and click it. If it is missing, use **Add desktop app** and choose it.
+3. Set the graphics preference to **High performance**. It shows the name of the other card.
+4. Close every browser window, then open BUP again.
+
+In BUP, open **Settings** and look under **Rendering** to see which card is in use. If your browser offers both cards itself, you can choose one there.
+
+### Still not working?
+
+- Update your browser and your graphics driver, then restart the computer.
+- Try the other browser: if Chrome has the problem, try Edge.
+- A dedicated graphics card is recommended. Built-in graphics can work, but renders take longer.
+- Ask on [Discord](https://discord.gg/BgYdYzz4uU) and say which card you have.
+
+---
+
+# Use BUP on a phone
+
+What you need, how to get your files over, and the touch controls.
+
+The whole app works on a phone: rendering, the palette swapper and the converter. Rendering uses the phone's own graphics chip.
+
+### What you need
+
+- **Android:** Android 12 or newer, with an up-to-date Chrome.
+- **iPhone and iPad:** iOS or iPadOS 26 or newer, in Safari.
+- Your Minecraft .jar and your schematics, saved on the phone.
+
+### Set it up
+
+1. On your computer, [find your Minecraft .jar](/wiki/minecraft-jar).
+2. Send the .jar and your schematics to the phone, for example through Google Drive or iCloud.
+3. On the phone, open [the app](/app/), then **Settings**, and choose the .jar.
+4. Open **Renderer** and press **Add files** to add a schematic.
+5. Pick a look and press **Preview**.
+
+You only do this once. The phone's browser remembers the .jar and your builds.
+
+
+### Touch controls
+
+| To do this | Do this on the picture |
+| --- | --- |
+| Turn and tilt the build | Drag with one finger |
+| Move the picture | Drag with two fingers |
+| Zoom | Pinch with two fingers |
+
+### Tips
+
+- Keep BUP open and the screen on while it renders. Phones pause pages in the background.
+- Very large builds can be too much for a phone's memory. Render those on a computer.
+- Use **Draft** quality to check a picture, then **Normal** for the one you post.
+
+---
+
+# The renderer, button by button
+
+Preview, 8 angles, Render, Render all, and Simple or Advanced mode.
+
+The renderer has three parts: your files on the left, the picture in the middle and the settings on the right. On a phone they are tabs.
+
+
+### The buttons under the picture
+
+| Button | What it does |
+| --- | --- |
+| **Preview** | A quick, small picture to check your settings. Free. |
+| **8 angles** | Shows the build from eight sides. Click one to use that direction. Free. |
+| **Render** | Makes the final picture and downloads it. Needs Pro. |
+| **Render all** | Renders every schematic in your list. Needs Pro. |
+| **Cancel** | Stops the current job. |
+| Folder button | Downloads the last render again. |
+
+### Above the picture
+
+- **Image** and **No background** switch between the picture and the cutout, when there is one.
+- In Advanced mode, a list sets how sharp previews are: **Fast**, **Balanced** or **Sharp**. Fast suits large builds and slower cards.
+- In Advanced mode, **Auto preview** updates the picture after each change. When it is off, press **Preview** yourself. In Simple mode the picture always follows your changes.
+
+### Find a good angle
+
+1. Press **8 angles**.
+2. Click the view you like.
+3. Drag on the picture to fine-tune it.
+
+
+### Simple and Advanced
+
+Switch modes at the bottom left, or at the top of the settings on a phone.
+
+- **Simple** has what most pictures need: look, background, shape, quality and clouds.
+- **Advanced** has every setting, in five tabs: Camera, Look, Output, Layers and Brand.
+
+Changes you make in Advanced still apply when you go back to Simple. **Reset all** puts everything back.
+
+### Your files
+
+Click a schematic in the list to work on it. The buttons under the list send it to the [palette swapper](/wiki/palette-swapper) or the [converter](/wiki/converter).
+
+---
+
+# Looks and lighting
+
+All 12 looks, and how to change the sun, colours and effects.
+
+A look sets the light, the colours and the background in one click. There are 12, in two groups.
+
+### Outdoors
+
+
+### Studio
+
+An empty studio with nothing around the build. These are best for store pictures.
+
+
+> Dark builds often stand out better in **Light**, and bright builds in **Dark** or **Dramatic**.
+
+### Change a look
+
+Switch to **Advanced** and open the **Look** tab. A change stays with that look, and the small reset arrow next to a slider puts it back.
+
+| Section | What it changes |
+| --- | --- |
+| **Effects** | Exposure (brightness), haze, depth of field, bloom (glow) and film grain |
+| **Sun** | Direction, height and how soft the shadows are |
+| **Light and materials** | Sky light, how strongly glowing blocks shine, light through leaves, water colour |
+| **Color grade** | Contrast, saturation, vibrance and vignette |
+| **Colors** | The colour of the sunlight, the sky and the horizon |
+
+### Quick fixes
+
+- **Too dark:** raise **Exposure**, or **Sky fill light** if only the shadows are too dark.
+- **Lanterns too weak or too strong:** change **Glowing blocks' light**.
+- **Shadow on the wrong side:** turn off **Place the sun automatically** and move **Sun compass angle**.
+- **Edges look blurry:** set **Depth of field** to 0.
+- **Too far off:** press **Reset this preset's look and colors**.
+
+---
+
+# Backgrounds, clouds and fog
+
+Dark or light studio, your own picture, no background, 3D clouds.
+
+### Choose a background
+
+In Simple mode, open **Background**. In Advanced, open the **Output** tab.
+
+| Background | Good for |
+| --- | --- |
+| **Matches the look** | The background that belongs to the look you picked |
+| **Studio, dark** | Bright builds, store pictures |
+| **Studio, light** | Dark builds, clean product shots |
+| **My own picture** | Your own artwork or a screenshot behind the build |
+| **No backdrop** (Advanced) | The real sky and ground around the build |
+
+### Save a copy without a background
+
+Turn on **Also save without background**. You then get a second, transparent PNG ending in `_nobg.png`, ready for Photoshop, Canva or any other editor.
+
+### 3D clouds
+
+These are real 3D clouds, lit by the same sun as the build.
+
+
+Clouds behind the build show best with a low camera. **Sea of clouds below** suits floating islands in a studio look. Clouds make a render slower.
+
+### Fog and light beams
+
+In Advanced, open **Output** and raise **Fog and light beams**. Beams show best with the sun behind the build:
+
+1. Open the **Look** tab and turn off **Place the sun automatically**.
+2. Move **Sun compass angle** until the light comes from behind the build.
+3. Lower **Sun height** for longer beams.
+
+### Ground and floor
+
+Also under **Output**:
+
+- **Ground** puts grass, sand, snow, water or stone around the build, or nothing.
+- **Concrete studio floor** and **Floor reflection** control the studio floor. The floor shows when there is no ground.
+- **Background forest** adds trees far away, on grass and snow.
+
+---
+
+# Camera and ground height
+
+Frame the build, and show or hide what is under it.
+
+### Move the camera on the picture
+
+| To do this | Mouse | Phone |
+| --- | --- | --- |
+| Turn and tilt | Drag | Drag with one finger |
+| Move the picture | Right-drag, or `Shift` + drag | Drag with two fingers |
+| Zoom | Scroll | Pinch |
+
+You see a rough picture while you drag and a clean one when you let go.
+
+### Exact values
+
+In Advanced, the **Camera** tab has a slider for everything. Click a number to type it.
+
+| Setting | What it does |
+| --- | --- |
+| **Direction around build** | Which side you see, from 0 to 360 |
+| **Camera height angle** | 0 is level, 90 looks straight down, below 0 looks up |
+| **Zoom** | How large the build is in the picture |
+| **Lens field of view** | Low makes the build look large and flat, high looks closer and more dramatic |
+| **Move camera** | Shifts the build left, right, up or down, for example to leave room for text |
+| **Tilt the horizon** | Leans the picture to one side |
+
+> For a build that looks huge, use a low height angle (3 to 10) and a low field of view (20 to 35).
+
+**Reset camera** puts everything back.
+
+### Show or hide what is underground
+
+Schematics often include dirt and stone below the build. In the **Camera** tab, **Ground height** has three choices:
+
+- **Show the whole schematic** keeps everything. Use this for floating islands, so the underside shows.
+- **Hide the underground (auto)** finds the ground and hides what is below it. Use this for houses and maps.
+- **Set the height myself** lets you choose how many layers to hide.
+
+**Lower 1 block** and **Raise 1 block** adjust it by one layer at a time.
+
+---
+
+# Size, shape and quality
+
+Every shape, exact pixel sizes, and what the quality setting changes.
+
+### Shapes
+
+Choose one under **Shape and size**.
+
+| Shape | Good for |
+| --- | --- |
+| **16:9** | YouTube, websites, most listings |
+| **2.39:1 film** | Wide banners |
+| **4:3** | Portfolios |
+| **1:1 square** | Instagram, Discord |
+| **4:5 social** | Instagram posts |
+| **9:16 phone** | Shorts, TikTok, stories |
+| **BuiltByBit (1024 × 512, 2:1)** | BuiltByBit resource covers, at the exact size |
+| **Custom size** | Anything else, up to 4096 × 4096 pixels |
+
+### Quality
+
+| Quality | Width | Samples | Use it for |
+| --- | --- | --- | --- |
+| **Draft** | 960 px | 16 | Checking a picture |
+| **Normal** | 1920 px | 80 | Almost everything |
+| **High** | 2560 px | 220 | Large banners, close-ups, dark scenes with many lights |
+
+Samples are how many rays of light BUP follows for each pixel. More samples mean cleaner shadows and a longer render.
+
+### Exact sizes
+
+In Advanced, open **Output**. Fill in **Width** and **Height** for an exact size. If you fill in only one, the other follows the shape. Empty boxes use the quality setting.
+
+### If renders take too long
+
+- Turn off 3D clouds and fog.
+- Use **Normal** instead of **High**. The difference is often hard to see.
+- Check that BUP uses [your fast graphics card](/wiki/graphics-card).
+- Close games and other programs that use the graphics card.
+
+---
+
+# Render many builds at once
+
+Render all, and profiles that keep every listing in one style.
+
+### Render a whole list
+
+1. Add all your schematics. You can select many files at once.
+2. Click one of them and set it up: look, background, shape, camera.
+3. Press **Preview** on two or three other builds to check that the settings suit them too.
+4. Press **Render all**. It shows how many builds it will render.
+
+Every build gets the same settings. The pictures download one after another, named after the schematic and the look. If one build fails, BUP carries on with the rest and tells you which one at the end.
+
+> Your browser may ask if BUP can download several files. Choose **Allow**.
+
+For ground height, use **Hide the underground (auto)** or **Show the whole schematic**. A fixed number of layers is rarely right for every build.
+
+### Keep one style with profiles
+
+A profile saves all your current render settings under a name, so every new listing matches the last one.
+
+1. Switch to **Advanced**.
+2. In the **Project** panel, open **Render profiles**.
+3. Type a name under **Save the current settings as** and press **Save**.
+
+Next time, choose it under **Load a profile**. To share your title, logo and colours, use a [brand kit](/wiki/branding).
+
+### The same build in other blocks
+
+To render one build in other blocks, save the themes you want in the [palette swapper](/wiki/palette-swapper) first, then add them all to the renderer.
+
+---
+
+# Title, logo and brand kits
+
+Put your studio on every picture, in the same style each time.
+
+Branding adds your title, logo and frame to finished renders. You set it up once and BUP uses it on every picture.
+
+### Set it up
+
+1. Switch to **Advanced** and open the **Brand** tab.
+2. Turn on **Add branding to my renders**.
+3. Pick a **Style preset** as a starting point. It keeps your own logo, name and text.
+4. Fill in **Main title**. Write `{name}` to use the name of each build.
+5. Under **Logo and frame**, choose your logo. A transparent PNG works best.
+
+
+Changes show on the picture right away. When you render, you get the plain picture and a second one ending in `_branded.png`.
+
+### What you can change
+
+| Section | What is in it |
+| --- | --- |
+| **Text** | Build name, a small top line such as FREE, and the main title |
+| **Axiom blueprint label** | An "Axiom Blueprints Available" label in a corner |
+| **Text behind the build** | [Big words behind the build](/wiki/text-behind) |
+| **Lettering** | Font, letter style, colours, and real block textures for the letters |
+| **Layout** | Where the title is, how large it is, and a dark fade behind it |
+| **Logo and frame** | Logo, studio name, corner panel and frame |
+
+For your own font, choose **My own font file** at the end of the font list.
+
+### Brand a picture you already have
+
+- Press **Brand a picture** at the top of the Brand tab to open any picture.
+- Or open **Render history** and press the picture button on a render (in Advanced mode).
+- Press **Save branded copy** to save it.
+
+### Brand kits
+
+Under **Brand kit**, **Export** saves all your branding to a file. **Import** loads it on another computer, or for someone else on your team. Pictures and font files are not inside the kit, so send your logo along with it.
+
+---
+
+# Text behind your build
+
+Big words between the background and the build.
+
+Large text between the background and the build, with the build standing in front of the letters.
+
+
+### Steps
+
+1. Pick a studio look, such as **Dark**. Plain backgrounds make the text easy to read.
+2. Switch to **Advanced** and open the **Brand** tab.
+3. Under **Text behind the build**, turn on **Big text between the background and the build**.
+4. Type your text. `{name}` puts in the name of the build.
+5. Choose a font and a colour, then set **Width** and **Letter height**.
+6. Press **Render**. The version with text ends in `_branded.png`.
+
+
+It works on its own. You don't have to turn on the title and logo.
+
+### Settings that look good
+
+The picture above uses:
+
+| Setting | Value |
+| --- | --- |
+| Font | League Gothic |
+| Width | 0.75 |
+| Letter height | 1.4 |
+| Larger first letters | Off |
+
+### Tips
+
+- Short words work best. Three to nine letters stay readable behind a build.
+- If the build hides too much, move the text up with **Position, top to bottom**, or zoom out.
+- **Fade out at the bottom** blends the letters into the background.
+- Leave room around the build. **8 angles** helps you find a side with a clear outline.
+
+---
+
+# Overlay layers
+
+Stickers, frames, light leaks and watermarks on top of a render.
+
+Layers are pictures on top of your render: stickers, frames, light leaks, dust or a watermark. You can use up to 8.
+
+### Add a layer
+
+1. Switch to **Advanced** and open the **Layers** tab.
+2. Press **Add overlay picture** and choose one or more files. Use PNG if it has to be see-through.
+3. Choose how it sits: **Place it** for a sticker, logo or badge, or **Cover the whole picture** for a frame or light leak.
+4. Set position, size, rotation and opacity.
+
+
+The top of the list is the front layer. The arrows change the order, the eye hides a layer, and the bin removes it.
+
+### Blend modes
+
+| Blend | Good for |
+| --- | --- |
+| **Normal** | Stickers, logos, frames |
+| **Screen** | Light leaks, glows, dust on a black background |
+| **Multiply** | Shadows, paper texture |
+| **Add** | Strong light |
+| **Overlay**, **Soft light** | Colour and contrast effects |
+
+### Put a layer under your title
+
+Turn off **In front of title and logo**.
+
+As with branding, the plain render is always saved too. The version with layers ends in `_branded.png`.
+
+---
+
+# Swap the blocks of a build
+
+Change a whole build to one of 27 themes, or block by block.
+
+The palette swapper rebuilds a whole schematic in other blocks. Stairs stay stairs, slabs stay slabs, and everything keeps its place and rotation.
+
+
+### Swap a whole build
+
+1. Open **Tools** and choose **Palette swapper**. If the build is already in the renderer, press **Swap blocks** under your files instead.
+2. Press **Open schematic**, or drop the file on the page.
+3. Pick one of the 27 themes. Each tile shows your own build in that theme.
+4. Use **Original** and **Themed** above the build to compare. Drag to turn it, scroll to zoom.
+5. Choose a file type under **Save as**, choose your **Game version**, and press **Save**.
+
+### Change a single block
+
+The **Blocks** list shows every material in the build and what it becomes.
+
+1. Click the block on the right side of the arrow.
+2. Search for the block you want and click it. Its stairs, slabs and walls change with it.
+
+**Keep** leaves the material as it is. **Theme's choice** goes back to the theme. **Undo my choices** clears all your changes.
+
+### Settings that matter
+
+- **Change the landscape too** also swaps grass, dirt, cliffs and sand, in themes that have their own.
+- **Match materials by** decides which block goes where. **Smart** suits most builds, **Light and dark** keeps the contrast, and **Most used** gives the main block to the largest surface.
+- **Game version** has to match your server. Blocks that don't exist in that version are left out.
+
+### Save every theme at once
+
+Press **All 27** to save the build in every theme, one file each. It uses the file type and version you chose, but not your changes to single blocks, because those belong to one theme. See [Turn one build into a theme pack](/wiki/theme-pack).
+
+> Large builds show a simpler preview to stay quick. Every block is still swapped and saved.
+
+### Render the result
+
+After you save, press **Render it** to open the new version in the renderer.
+
+---
+
+# Make your own theme
+
+Save the blocks you like as a theme you can use on any build.
+
+If you often use the same blocks, save them as a theme.
+
+1. In the palette swapper, pick the theme that is closest to what you want.
+2. Press **New** at the top of the themes.
+3. Give it a name, and choose the wood and the colour.
+4. Click blocks in the list to add them, and click a chosen block to remove it.
+5. Press **Save theme**.
+
+
+### How the blocks are used
+
+The first block is the **main** one and covers the largest part of the build. BUP puts the others where they fit best by how light or dark they are.
+
+- Pick 5 to 8 blocks, with some light and some dark. If all blocks are similar, the build loses its detail.
+- **Wood** is used for doors, fences, signs and logs.
+- **Colour** is used for wool, carpets, beds, glass and other coloured blocks.
+
+### Change or delete a theme
+
+Choose your theme, then press **Edit** or the bin next to it. Your themes stay in this browser. The 27 ready-made themes can't be deleted.
+
+---
+
+# Convert schematics and blueprints
+
+Schematics to Axiom .bp and back, with a picture for each.
+
+The blueprint converter turns schematics into Axiom blueprints (.bp), and blueprints back into schematics.
+
+
+### Schematics to Axiom .bp
+
+1. Open **Tools** and choose **Blueprint converter**.
+2. Press **Files**, or drop your files on the page. In Chrome and Edge on a computer, **Folder** adds a whole folder.
+3. Under **Make**, choose **Axiom .bp**.
+4. Fill in your name under **Author**, if you like.
+5. Press **Convert**.
+
+Every blueprint gets a picture for Axiom's library. Set your .jar in **Settings** to draw it with real block textures.
+
+### Blueprints to schematics
+
+Choose **WorldEdit .schem** under **Make**, add your `.bp` files and press **Convert**.
+
+### Options
+
+| Option | What it does |
+| --- | --- |
+| **Save in** | Where the files go. Empty means your Downloads folder. |
+| **Look inside subfolders** | Also converts folders inside the folder you add. The same folders are made for the results. |
+| **Replace files that are already there** | Off skips files you already converted |
+| **Background** | Behind the library picture: Axiom blue, none, or your own colour |
+| **Hold it by** | Where the blueprint hangs on your cursor in Axiom: centre or corner |
+
+### File types
+
+| Opens | Saves |
+| --- | --- |
+| `.schem`, `.litematic`, `.schematic`, `.nbt` | `.bp` |
+| `.bp` | `.schem` |
+
+A yellow line under a file tells you what was left out, such as mobs, item frames or what was inside chests.
+
+---
+
+# Make a resource cover image
+
+A 1024 × 512 cover for BuiltByBit, start to finish.
+
+A cover for BuiltByBit is 1024 × 512 pixels. This guide makes one from a schematic.
+
+
+### Steps
+
+1. **Add your build** to the renderer.
+2. **Set the size.** Under **Shape and size**, choose **BuiltByBit (1024 × 512, 2:1)**.
+3. **Pick a studio look.** Use **Dark** for a bright build and **Light** for a dark one.
+4. **Find the angle.** Press **8 angles**, click the best one, then drag to fine-tune. Show two sides of the build, not one flat wall.
+5. **Fill the frame.** Covers are shown small in lists, so zoom in until the build almost touches the top and bottom.
+6. **Add clouds** with **A few** or **Around the build** if the build floats.
+7. **Add your name.** Switch to **Advanced**, open **Brand**, and add a title, your logo, or [text behind the build](/wiki/text-behind).
+8. **Render.** Set quality to **High** and press **Render**.
+
+### Before you upload
+
+- Look at it at a quarter of its size. You should still see what it is.
+- Keep titles short, and keep them away from the edges.
+- Use the same look for all your listings, so your store looks like one shop. [Profiles](/wiki/many-builds) make that easy.
+- Render a few more pictures from other angles for the gallery. Use **16:9** for those.
+
+### Rules
+
+Check the store's own rules for images, and only advertise builds you made or are allowed to sell.
+
+---
+
+# Turn one build into a theme pack
+
+One build, many themes, with a matching picture of each.
+
+One build can become several products: the same spawn in sandstone, cherry, copper or ice. This guide makes the files and a matching picture of each.
+
+
+### 1. Make the themes
+
+1. Open the build in the [palette swapper](/wiki/palette-swapper).
+2. Set **Game version** and **Save as** first. They apply to every file.
+3. Click through the themes and note the ones that suit the build.
+4. Press **All 27**, or pick single themes and press **Save** for each.
+
+### 2. Check them
+
+Not every theme suits every build. Open the ones you want to sell and look for blocks that seem out of place. Click a block in the **Blocks** list to change it, then press **Save** for that theme. **All 27** always uses the themes as they are.
+
+Paste each one into a test world before you sell it, and check chests, signs and doors.
+
+### 3. Render them the same way
+
+1. Add the files you kept to the renderer.
+2. Set the look, size and camera on one of them.
+3. Press **Render all**.
+
+All pictures have the same angle and light, so buyers can compare the themes at a glance.
+
+### 4. List them
+
+- Sell the themes as separate listings, or as one pack with a higher price.
+- Use the original as the cover and show the themes in the gallery.
+- Say which game version and file types are included.
+
+---
+
+# Where your files and renders go
+
+Downloads, render history, and what stays in your browser.
+
+### Where renders go
+
+Finished renders go to your browser's Downloads folder. In Chrome and Edge on a computer you can choose another folder in **Settings**, under **Output folder**.
+
+| File name | What it is |
+| --- | --- |
+| `name_look.png` | The plain render |
+| `name_look_nobg.png` | The build without a background |
+| `name_look_branded.png` | With your title, logo, text or layers |
+
+BUP never replaces an older render. It adds a number to the name.
+
+### Render history
+
+**Render history** keeps your last 200 renders in this browser. From there you can download a picture again or add your branding to it.
+
+
+> History is not a backup. Clearing the site data in your browser removes it, so download what you want to keep.
+
+### What stays on your computer
+
+Your schematics, textures, pictures and settings are opened and kept by your own browser. They are never uploaded. BUP does count how often it is used, without your files or their names. You can turn that off in **Settings**, under **Usage statistics**. The details are in the [privacy policy](/legal/privacy).
+
+### Use BUP on another computer
+
+Files and settings don't move by themselves. On the new computer, choose your .jar again, add your builds, import your [brand kit](/wiki/branding), and activate your [licence key](/wiki/subscription).
+
+---
+
+# Subscription and licence key
+
+What is free, how to activate Pro, and how to cancel.
+
+### Free and Pro
+
+| | Free | Pro |
+| --- | --- | --- |
+| Previews and 8 angles | Yes | Yes |
+| Every look and setting | Yes | Yes |
+| Palette swapper, including All 27 | Yes | Yes |
+| Blueprint converter | Yes | Yes |
+| Final renders | No | Yes |
+| Render all | No | Yes |
+| Saving branded pictures | No | Yes |
+
+Pro costs $5 a month and you can cancel whenever you like. See [pricing](/#pricing).
+
+### Activate Pro
+
+1. Subscribe on the [pricing page](/#pricing). Payment is handled by Polar.
+2. Copy the licence key Polar gives you after payment. You can also find it in the [customer portal](https://polar.sh/4aly/portal).
+3. In BUP, open **Account**.
+4. Paste the key and press **Activate**.
+
+
+### Move to another browser or computer
+
+A key works in a limited number of browsers. If it says the key is already in use, open **Account** in the browser you no longer need and press **Remove from this browser**. Then activate it in the new one.
+
+### Without internet
+
+BUP checks your subscription now and then. If you are offline, Pro keeps working for 7 days after the last check.
+
+### Cancel or change your card
+
+Open **Account** and press **Manage subscription**, or go to the [customer portal](https://polar.sh/4aly/portal). There you can cancel, change your card and download invoices.
+
+---
+
+# Fix a problem
+
+What each message means and what to do about it.
+
+Find the message you see below. If your problem isn't here, ask on [Discord](https://discord.gg/BgYdYzz4uU). The **Support** button in the app goes there too.
+
+### Before you start
+
+#### BUP says my graphics card is off or can't be used
+
+Follow [Set up your graphics card](/wiki/graphics-card). It has the steps for each browser.
+
+#### "No block textures found in that file"
+
+The file isn't Minecraft's own .jar. Choose one from `.minecraft/versions`, not a mod, a server or an installer. [Where to find it](/wiki/minecraft-jar).
+
+#### "BUP no longer has this file"
+
+The browser's site data was cleared, so BUP lost the file. Add it again.
+
+#### "This schematic contains only air"
+
+The selection was empty when the schematic was saved. Copy the build again in the game and save it once more.
+
+### The picture
+
+#### Some blocks are missing or have no texture
+
+Your .jar is older than the build. Choose a newer version in **Settings**. Blocks from mods have no texture in Minecraft's own .jar.
+
+#### The picture is black or empty
+
+1. Close every browser window and open BUP again.
+2. Update your browser and your graphics driver.
+3. Turn off clouds and fog, and try **Draft** quality.
+4. If it is still black, tell us on Discord which graphics card you have.
+
+#### The bottom of my build is cut off
+
+In **Advanced**, open **Camera** and set **Ground height** to **Show the whole schematic**.
+
+#### There is dirt or stone under my build
+
+Set **Ground height** to **Hide the underground (auto)**, then use **Lower 1 block** or **Raise 1 block**.
+
+#### The build is too small or off centre
+
+Press **Reset camera** in the **Camera** tab, then zoom in. Single blocks far away from the build also make it look small. Remove them from the schematic.
+
+### Speed
+
+#### Rendering is slow
+
+- Check in **Settings**, under **Rendering**, that BUP uses your fast card. [How to switch](/wiki/graphics-card).
+- Turn off 3D clouds and fog, and use **Normal** quality.
+- Close games and other programs that use the graphics card.
+
+#### Previews lag while I drag
+
+Switch to **Advanced** and set the list above the picture to **Fast**, or turn off **Auto preview** there.
+
+### Saving
+
+#### Nothing downloads
+
+Your browser may be blocking several downloads at once. Click the icon in the address bar and choose **Allow**. Every render is also in **Render history**.
+
+#### "The browser isn't allowed to save in this folder"
+
+Allow it when the browser asks, or clear **Output folder** in **Settings** to use Downloads.
+
+### Licence
+
+#### "That key wasn't found"
+
+Copy the key again from the [customer portal](https://polar.sh/4aly/portal), without spaces before or after it.
+
+#### "This key can't be used"
+
+It has expired, or it is active in too many browsers. See [Move to another browser](/wiki/subscription).
+
+#### "Can't reach the license server"
+
+Check your internet connection. An ad blocker or a school network can also block `api.polar.sh`.
 
 ---
 

@@ -12,7 +12,7 @@ export default function Footer() {
         <div className="foot__top">
           <div className="foot__brand">
             <span className="brand"><img src="/logo.svg" alt="" width={24} height={24} />BUP</span>
-            <p className="foot__line">Builders Utility Program. A web app that turns your Minecraft builds into cinematic renders, with a growing toolbox made for builders.</p>
+            <p className="foot__line">Builders Utility Program. Renders, block swapping and blueprints for commercial Minecraft builders.</p>
             <a className="foot__mail" href={settings.app.path}>Open the app</a>
           </div>
           <nav className="foot__cols" aria-label="Footer links">
@@ -22,6 +22,15 @@ export default function Footer() {
                 <li><Link to="/#features">Features</Link></li>
                 <li><a href={settings.app.path}>Open the app</a></li>
                 <li><Link to="/#pricing">Pricing</Link></li>
+              </ul>
+            </div>
+            <div>
+              <p className="foot__h">Help</p>
+              <ul>
+                <li><Link to="/wiki">Wiki</Link></li>
+                <li><Link to="/wiki/first-render">Your first render</Link></li>
+                <li><Link to="/wiki/troubleshooting">Fix a problem</Link></li>
+                <li><a href={settings.contact[0].href} target="_blank" rel="noreferrer">Discord</a></li>
               </ul>
             </div>
             <div>

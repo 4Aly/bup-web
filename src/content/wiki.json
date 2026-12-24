@@ -1,0 +1,35 @@
+[
+  { "group": "Start here", "pages": [
+    { "slug": "first-render", "title": "Your first render", "text": "From a schematic to a finished picture in five steps." },
+    { "slug": "minecraft-jar", "title": "Find your Minecraft .jar", "text": "Where the game file is that BUP reads block textures from." },
+    { "slug": "graphics-card", "title": "Set up your graphics card", "text": "Turn on hardware acceleration and use the faster card in a laptop." },
+    { "slug": "phone", "title": "Use BUP on a phone", "text": "What you need, how to get your files over, and the touch controls." }
+  ] },
+  { "group": "Rendering", "pages": [
+    { "slug": "renderer", "title": "The renderer, button by button", "text": "Preview, 8 angles, Render, Render all, and Simple or Advanced mode." },
+    { "slug": "looks", "title": "Looks and lighting", "text": "All 12 looks, and how to change the sun, colours and effects." },
+    { "slug": "backgrounds-clouds", "title": "Backgrounds, clouds and fog", "text": "Dark or light studio, your own picture, no background, 3D clouds." },
+    { "slug": "camera", "title": "Camera and ground height", "text": "Frame the build, and show or hide what is under it." },
+    { "slug": "size-quality", "title": "Size, shape and quality", "text": "Every shape, exact pixel sizes, and what the quality setting changes." },
+    { "slug": "many-builds", "title": "Render many builds at once", "text": "Render all, and profiles that keep every listing in one style." }
+  ] },
+  { "group": "Branding", "pages": [
+    { "slug": "branding", "title": "Title, logo and brand kits", "text": "Put your studio on every picture, in the same style each time." },
+    { "slug": "text-behind", "title": "Text behind your build", "text": "Big words between the background and the build." },
+    { "slug": "layers", "title": "Overlay layers", "text": "Stickers, frames, light leaks and watermarks on top of a render." }
+  ] },
+  { "group": "Tools", "pages": [
+    { "slug": "palette-swapper", "title": "Swap the blocks of a build", "text": "Change a whole build to one of 27 themes, or block by block." },
+    { "slug": "own-themes", "title": "Make your own theme", "text": "Save the blocks you like as a theme you can use on any build." },
+    { "slug": "converter", "title": "Convert schematics and blueprints", "text": "Schematics to Axiom .bp and back, with a picture for each." }
+  ] },
+  { "group": "Guides for your store", "pages": [
+    { "slug": "resource-cover", "title": "Make a resource cover image", "text": "A 1024 × 512 cover for BuiltByBit, start to finish." },
+    { "slug": "theme-pack", "title": "Turn one build into a theme pack", "text": "One build, many themes, with a matching picture of each." }
+  ] },
+  { "group": "Account and help", "pages": [
+    { "slug": "files", "title": "Where your files and renders go", "text": "Downloads, render history, and what stays in your browser." },
+    { "slug": "subscription", "title": "Subscription and licence key", "text": "What is free, how to activate Pro, and how to cancel." },
+    { "slug": "troubleshooting", "title": "Fix a problem", "text": "What each message means and what to do about it." }
+  ] }
+]

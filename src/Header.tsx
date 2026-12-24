@@ -1,4 +1,6 @@
 import { Link, useLocation } from "react-router-dom";
+import { useState } from "react";
+import { Menu, X } from "lucide-react";
 import { motion } from "motion/react";
 import { Button } from "./components/ui/button";
 import settings from "./content/settings.json";
@@ -6,6 +8,7 @@ import settings from "./content/settings.json";
 const LINKS = [
   { to: "/#features", label: "Features" },
   { to: "/#pricing", label: "Pricing" },
+  { to: "/wiki", label: "Wiki" },
   { to: "/legal", label: "Legal" },
 ];
 
@@ -19,6 +22,7 @@ function DiscordIcon({ className }: { className?: string }) {
 
 export default function Header() {
   const { pathname } = useLocation();
+  const [open, setOpen] = useState(false);
   return (
     <header className="sticky top-0 z-40 border-b border-zinc-800/80 bg-zinc-950/70 backdrop-blur-xl">
       <div className="mx-auto flex h-14 max-w-[1120px] items-center justify-between px-6">
@@ -28,7 +32,7 @@ export default function Header() {
         </Link>
         <nav className="hidden items-center gap-1 md:flex" aria-label="Main">
           {LINKS.map((l) => {
-            const active = l.to === "/legal" && pathname.startsWith("/legal");
+            const active = !l.to.includes("#") && pathname.startsWith(l.to);
             return (
               <Link key={l.to} to={l.to} className="relative rounded-md px-3 py-1.5 text-sm text-zinc-400 transition-colors hover:text-zinc-50 aria-[current=page]:text-zinc-50" aria-current={active ? "page" : undefined}>
                 {l.label}
@@ -51,8 +55,16 @@ export default function Header() {
           <Button asChild size="sm">
             <a href={settings.app.path}>Open app</a>
           </Button>
+          <button type="button" aria-expanded={open} aria-controls="menu" aria-label={open ? "Close the menu" : "Open the menu"} onClick={() => setOpen(!open)} className="-mr-2 flex size-10 items-center justify-center text-zinc-300 md:hidden">
+            {open ? <X className="size-5" /> : <Menu className="size-5" />}
+          </button>
         </div>
       </div>
+      {open && (
+        <nav id="menu" aria-label="Main" className="border-t border-zinc-800 bg-zinc-950 px-6 py-2 md:hidden">
+          {LINKS.map((l) => <Link key={l.to} to={l.to} onClick={() => setOpen(false)} className="block border-b border-zinc-900 py-3 text-zinc-200 last:border-0">{l.label}</Link>)}
+        </nav>
+      )}
     </header>
   );
 }

@@ -1,13 +1,40 @@
 # BUP
 
-> Builders Utility Program. Render your Minecraft builds like a trailer.
+> Builders Utility Program. Renders and block swapping for commercial Minecraft builders.
 
-BUP is a web app for Minecraft builders. It runs in the browser at https://builders-utility.online/app/ with nothing to install. It renders builds into trailer-style images and includes a growing toolbox: a palette swapper and a blueprint converter. Rendering happens on the visitor's own graphics card (WebGPU, Chrome or Edge), and textures are read from their own copy of Minecraft. No files are uploaded.
+BUP is a web app for Minecraft builders. It runs in the browser at https://builders-utility.online/app/ with nothing to install. It is made for commercial builders: it renders builds into store images, swaps all blocks of a build to one of 27 themes, and converts between schematics and Axiom blueprints. Rendering happens on the visitor's own graphics card (WebGPU, in Chrome, Edge or a recent phone), and textures are read from their own copy of Minecraft. No files are uploaded.
 
 ## Pages
 
 - [Home](https://builders-utility.online/): what BUP is and the plans.
 - [App](https://builders-utility.online/app/): BUP itself.
+
+## Wiki
+
+- [Your first render](https://builders-utility.online/wiki/first-render): From a schematic to a finished picture in five steps.
+- [Find your Minecraft .jar](https://builders-utility.online/wiki/minecraft-jar): Where the game file is that BUP reads block textures from.
+- [Set up your graphics card](https://builders-utility.online/wiki/graphics-card): Turn on hardware acceleration and use the faster card in a laptop.
+- [Use BUP on a phone](https://builders-utility.online/wiki/phone): What you need, how to get your files over, and the touch controls.
+- [The renderer, button by button](https://builders-utility.online/wiki/renderer): Preview, 8 angles, Render, Render all, and Simple or Advanced mode.
+- [Looks and lighting](https://builders-utility.online/wiki/looks): All 12 looks, and how to change the sun, colours and effects.
+- [Backgrounds, clouds and fog](https://builders-utility.online/wiki/backgrounds-clouds): Dark or light studio, your own picture, no background, 3D clouds.
+- [Camera and ground height](https://builders-utility.online/wiki/camera): Frame the build, and show or hide what is under it.
+- [Size, shape and quality](https://builders-utility.online/wiki/size-quality): Every shape, exact pixel sizes, and what the quality setting changes.
+- [Render many builds at once](https://builders-utility.online/wiki/many-builds): Render all, and profiles that keep every listing in one style.
+- [Title, logo and brand kits](https://builders-utility.online/wiki/branding): Put your studio on every picture, in the same style each time.
+- [Text behind your build](https://builders-utility.online/wiki/text-behind): Big words between the background and the build.
+- [Overlay layers](https://builders-utility.online/wiki/layers): Stickers, frames, light leaks and watermarks on top of a render.
+- [Swap the blocks of a build](https://builders-utility.online/wiki/palette-swapper): Change a whole build to one of 27 themes, or block by block.
+- [Make your own theme](https://builders-utility.online/wiki/own-themes): Save the blocks you like as a theme you can use on any build.
+- [Convert schematics and blueprints](https://builders-utility.online/wiki/converter): Schematics to Axiom .bp and back, with a picture for each.
+- [Make a resource cover image](https://builders-utility.online/wiki/resource-cover): A 1024 × 512 cover for BuiltByBit, start to finish.
+- [Turn one build into a theme pack](https://builders-utility.online/wiki/theme-pack): One build, many themes, with a matching picture of each.
+- [Where your files and renders go](https://builders-utility.online/wiki/files): Downloads, render history, and what stays in your browser.
+- [Subscription and licence key](https://builders-utility.online/wiki/subscription): What is free, how to activate Pro, and how to cancel.
+- [Fix a problem](https://builders-utility.online/wiki/troubleshooting): What each message means and what to do about it.
+
+## Legal
+
 - [Privacy](https://builders-utility.online/legal/privacy)
 - [Terms](https://builders-utility.online/legal/terms)
 - [EULA](https://builders-utility.online/legal/eula)
@@ -15,8 +42,8 @@ BUP is a web app for Minecraft builders. It runs in the browser at https://build
 
 ## Plans
 
-- Free: $0. Explore every tool and preview your renders. Includes every tool unlocked, live preview of any render, palette swapper and blueprint converter, your own schematics and textures.
-- Pro: $5 / month. Unlock final, full-quality exports and branding. Includes everything in free, save final renders as png, any size, branded thumbnails and backgrounds, nothing to install, just your licence key, cancel anytime.
+- Free: $0. Try every tool and preview your renders. Includes unlimited previews and 8 angles, all 12 looks and every setting, palette swapper with 27 themes, blueprint converter.
+- Pro: $5 / month. Save finished renders for your store. Includes everything in free, final renders up to 4096 × 4096, render a whole list at once, save your title, logo and text on pictures, cancel anytime.
 
 ## Full text
 

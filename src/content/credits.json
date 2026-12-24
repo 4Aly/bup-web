@@ -1,0 +1,34 @@
+{
+  "name": "EcoSMP",
+  "url": "https://www.patreon.com/cw/EcoSMP_Official",
+  "builds": [
+    "Victorian inn",
+    "Starfall castle",
+    "Tidewatch manor"
+  ],
+  "files": [
+    "cover_inn",
+    "cover_manor",
+    "r_simple",
+    "r_angles",
+    "a_camera",
+    "a_layers",
+    "a_brand",
+    "swap",
+    "history",
+    "convert",
+    "convert_c",
+    "look_cinematic",
+    "look_vibrant",
+    "look_warm_evening",
+    "look_moonlit",
+    "look_winter",
+    "look_god_rays",
+    "look_showcase",
+    "look_showcase_light",
+    "look_showcase_hero",
+    "look_cloud_golden",
+    "look_fantasy",
+    "look_frosty_night"
+  ]
+}
