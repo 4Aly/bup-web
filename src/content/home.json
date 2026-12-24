@@ -31,6 +31,7 @@
     { "q": "Are my schematics uploaded?", "a": "No. Your browser opens and keeps your builds, textures and renders on your own device." },
     { "q": "What do I need to start?", "a": "A schematic and your own Minecraft: Java Edition .jar, which BUP reads the block textures from.", "to": "/wiki/minecraft-jar", "link": "Where to find the .jar" },
     { "q": "What is free?", "a": "Previews, all looks and settings, the palette swapper and the converter. Pro adds final renders, batch rendering and saving branded pictures.", "to": "/wiki/subscription", "link": "Free and Pro compared" },
+    { "q": "How many devices can I use Pro on?", "a": "One. Each licence works on 1 device. To switch, remove it from the old device first, then activate it on the new one.", "to": "/wiki/subscription", "link": "Move your licence" },
     { "q": "Does it work on a phone?", "a": "Yes, on Android 12 or newer with Chrome, and on iPhone and iPad with version 26 or newer.", "to": "/wiki/phone", "link": "Set it up on a phone" }
   ],
   "cta": {

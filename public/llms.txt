@@ -43,7 +43,7 @@ BUP is a web app for Minecraft builders. It runs in the browser at https://build
 ## Plans
 
 - Free: $0. Try every tool and preview your renders. Includes unlimited previews and 8 angles, all 12 looks and every setting, palette swapper with 27 themes, blueprint converter.
-- Pro: $5 / month. Save finished renders for your store. Includes everything in free, final renders up to 4096 × 4096, render a whole list at once, save your title, logo and text on pictures, cancel anytime.
+- Pro: $5 / month. Save finished renders for your store. Includes everything in free, final renders up to 4096 × 4096, render a whole list at once, save your title, logo and text on pictures, 1 licence works on 1 device, cancel anytime.
 
 ## Full text
 
