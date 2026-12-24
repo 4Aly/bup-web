@@ -6,11 +6,11 @@ BUP is a Windows desktop app for Minecraft builders. It renders builds into trai
 
 ## Pages
 
-- [Home](https://bup.example/): what BUP is and the plans.
-- [Privacy](https://bup.example/legal/privacy)
-- [Terms](https://bup.example/legal/terms)
-- [EULA](https://bup.example/legal/eula)
-- [Credits and licenses](https://bup.example/legal/credits)
+- [Home](https://builders-utility.online/): what BUP is and the plans.
+- [Privacy](https://builders-utility.online/legal/privacy)
+- [Terms](https://builders-utility.online/legal/terms)
+- [EULA](https://builders-utility.online/legal/eula)
+- [Credits and licenses](https://builders-utility.online/legal/credits)
 
 ## Plans
 
@@ -19,4 +19,4 @@ BUP is a Windows desktop app for Minecraft builders. It renders builds into trai
 
 ## Full text
 
-- [llms-full.txt](https://bup.example/llms-full.txt)
+- [llms-full.txt](https://builders-utility.online/llms-full.txt)

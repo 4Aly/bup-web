@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bup.example/sitemap.xml
+Sitemap: https://builders-utility.online/sitemap.xml
