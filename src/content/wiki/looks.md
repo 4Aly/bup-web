@@ -1,19 +1,4 @@
-A look sets the light, the colours and the background in one click. There are 12, in two groups.
-
-## Outdoors
-
-:::grid
-![Cinematic: soft, bright daylight](/img/look_cinematic.webp)
-![Vibrant: punchy, colourful daylight](/img/look_vibrant.webp)
-![Evening: low golden sun and long shadows](/img/look_warm_evening.webp)
-![Night: blue moonlight and glowing lanterns](/img/look_moonlit.webp)
-![Winter: cold light on snowy ground](/img/look_winter.webp)
-![Misty: morning mist](/img/look_god_rays.webp)
-:::
-
-## Studio
-
-An empty studio with nothing around the build. These are best for store pictures.
+A look sets the light, the colours and the background in one click. There are 6, all in an empty studio with nothing around the build.
 
 :::grid
 ![Dark: clean dark studio](/img/look_showcase.webp)

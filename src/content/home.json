@@ -23,8 +23,7 @@
     { "file": "theme_lagoon", "label": "Prismarine lagoon", "blocks": ["#63a897", "#dccd9b", "#c0605e"] }
   ],
   "looks": [
-    ["showcase", "Dark"], ["showcase_light", "Light"], ["showcase_hero", "Dramatic"], ["cloud_golden", "Golden"], ["fantasy", "Purple"], ["frosty_night", "Icy"],
-    ["cinematic", "Cinematic"], ["vibrant", "Vibrant"], ["warm_evening", "Evening"], ["moonlit", "Night"], ["winter", "Winter"], ["god_rays", "Misty"]
+    ["showcase", "Dark"], ["showcase_light", "Light"], ["showcase_hero", "Dramatic"], ["cloud_golden", "Golden"], ["fantasy", "Purple"], ["frosty_night", "Icy"]
   ],
   "faq": [
     { "q": "Do I have to install anything?", "a": "No. BUP runs in an up-to-date Chrome or Edge. It uses your own graphics card, so there is no queue." },

@@ -16,7 +16,7 @@ BUP is a web app for Minecraft builders. It runs in the browser at https://build
 - [Set up your graphics card](https://builders-utility.online/wiki/graphics-card): Turn on hardware acceleration and use the faster card in a laptop.
 - [Use BUP on a phone](https://builders-utility.online/wiki/phone): What you need, how to get your files over, and the touch controls.
 - [The renderer, button by button](https://builders-utility.online/wiki/renderer): Preview, 8 angles, Render, Render all, and Simple or Advanced mode.
-- [Looks and lighting](https://builders-utility.online/wiki/looks): All 12 looks, and how to change the sun, colours and effects.
+- [Looks and lighting](https://builders-utility.online/wiki/looks): All 6 looks, and how to change the sun, colours and effects.
 - [Backgrounds, clouds and fog](https://builders-utility.online/wiki/backgrounds-clouds): Dark or light studio, your own picture, no background, 3D clouds.
 - [Camera and ground height](https://builders-utility.online/wiki/camera): Frame the build, and show or hide what is under it.
 - [Size, shape and quality](https://builders-utility.online/wiki/size-quality): Every shape, exact pixel sizes, and what the quality setting changes.
@@ -42,7 +42,7 @@ BUP is a web app for Minecraft builders. It runs in the browser at https://build
 
 ## Plans
 
-- Free: $0. Try every tool and preview your renders. Includes unlimited previews and 8 angles, all 12 looks and every setting, palette swapper with 27 themes, blueprint converter.
+- Free: $0. Try every tool and preview your renders. Includes unlimited previews and 8 angles, all 6 looks and every setting, palette swapper with 27 themes, blueprint converter.
 - Pro: $5 / month. Save finished renders for your store. Includes everything in free, final renders up to 4096 × 4096, render a whole list at once, save your title, logo and text on pictures, 1 licence works on 1 device, cancel anytime.
 
 ## Full text

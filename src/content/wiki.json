@@ -7,7 +7,7 @@
   ] },
   { "group": "Rendering", "pages": [
     { "slug": "renderer", "title": "The renderer, button by button", "text": "Preview, 8 angles, Render, Render all, and Simple or Advanced mode." },
-    { "slug": "looks", "title": "Looks and lighting", "text": "All 12 looks, and how to change the sun, colours and effects." },
+    { "slug": "looks", "title": "Looks and lighting", "text": "All 6 looks, and how to change the sun, colours and effects." },
     { "slug": "backgrounds-clouds", "title": "Backgrounds, clouds and fog", "text": "Dark or light studio, your own picture, no background, 3D clouds." },
     { "slug": "camera", "title": "Camera and ground height", "text": "Frame the build, and show or hide what is under it." },
     { "slug": "size-quality", "title": "Size, shape and quality", "text": "Every shape, exact pixel sizes, and what the quality setting changes." },

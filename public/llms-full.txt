@@ -6,7 +6,7 @@ BUP is an independent project and not an official Minecraft product.
 
 ## Plans
 
-- Free: $0. Try every tool and preview your renders. Includes unlimited previews and 8 angles, all 12 looks and every setting, palette swapper with 27 themes, blueprint converter.
+- Free: $0. Try every tool and preview your renders. Includes unlimited previews and 8 angles, all 6 looks and every setting, palette swapper with 27 themes, blueprint converter.
 - Pro: $5 / month. Save finished renders for your store. Includes everything in free, final renders up to 4096 × 4096, render a whole list at once, save your title, logo and text on pictures, 1 licence works on 1 device, cancel anytime.
 
 ---
@@ -35,7 +35,7 @@ You need three things: a schematic of your build, your Minecraft .jar, and an up
 
 ### What next
 
-- [Try the 12 looks](/wiki/looks)
+- [Try the 6 looks](/wiki/looks)
 - [Make a resource cover image](/wiki/resource-cover)
 - [Change the blocks of the build](/wiki/palette-swapper)
 
@@ -232,16 +232,9 @@ Click a schematic in the list to work on it. The buttons under the list send it 
 
 # Looks and lighting
 
-All 12 looks, and how to change the sun, colours and effects.
+All 6 looks, and how to change the sun, colours and effects.
 
-A look sets the light, the colours and the background in one click. There are 12, in two groups.
-
-### Outdoors
-
-
-### Studio
-
-An empty studio with nothing around the build. These are best for store pictures.
+A look sets the light, the colours and the background in one click. There are 6, all in an empty studio with nothing around the build.
 
 
 > Dark builds often stand out better in **Light**, and bright builds in **Dark** or **Dramatic**.
@@ -281,8 +274,18 @@ In Simple mode, open **Background**. In Advanced, open the **Output** tab.
 | **Matches the look** | The background that belongs to the look you picked |
 | **Studio, dark** | Bright builds, store pictures |
 | **Studio, light** | Dark builds, clean product shots |
+| **Studio, my color** | Any colour you like, for example your store's |
 | **My own picture** | Your own artwork or a screenshot behind the build |
-| **No backdrop** (Advanced) | The real sky and ground around the build |
+
+### Use your own colour
+
+Click a colour under **Background color**, or choose **Pick any color**. The studio floor takes the same colour.
+
+### Use your own picture
+
+Choose **My own picture**, then move it with **Position, left to right**, **Position, top to bottom** and **Size**.
+
+**Light from the background** lets the colours of your picture fall on the build, so both fit together. Set it to 0 to keep the look's own light. It works with your own colour too.
 
 ### Save a copy without a background
 
@@ -303,13 +306,9 @@ In Advanced, open **Output** and raise **Fog and light beams**. Beams show best 
 2. Move **Sun compass angle** until the light comes from behind the build.
 3. Lower **Sun height** for longer beams.
 
-### Ground and floor
+### Studio floor
 
-Also under **Output**:
-
-- **Ground** puts grass, sand, snow, water or stone around the build, or nothing.
-- **Concrete studio floor** and **Floor reflection** control the studio floor. The floor shows when there is no ground.
-- **Background forest** adds trees far away, on grass and snow.
+In Advanced, open **Output**. **Studio floor** turns the floor on or off, and **Floor reflection** sets how shiny it is. The floor takes its colour from the background.
 
 ---
 

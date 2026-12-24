@@ -19,6 +19,6 @@ You need three things: a schematic of your build, your Minecraft .jar, and an up
 
 ## What next
 
-- [Try the 12 looks](/wiki/looks)
+- [Try the 6 looks](/wiki/looks)
 - [Make a resource cover image](/wiki/resource-cover)
 - [Change the blocks of the build](/wiki/palette-swapper)

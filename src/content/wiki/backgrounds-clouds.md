@@ -7,8 +7,18 @@ In Simple mode, open **Background**. In Advanced, open the **Output** tab.
 | **Matches the look** | The background that belongs to the look you picked |
 | **Studio, dark** | Bright builds, store pictures |
 | **Studio, light** | Dark builds, clean product shots |
+| **Studio, my color** | Any colour you like, for example your store's |
 | **My own picture** | Your own artwork or a screenshot behind the build |
-| **No backdrop** (Advanced) | The real sky and ground around the build |
+
+## Use your own colour
+
+Click a colour under **Background color**, or choose **Pick any color**. The studio floor takes the same colour.
+
+## Use your own picture
+
+Choose **My own picture**, then move it with **Position, left to right**, **Position, top to bottom** and **Size**.
+
+**Light from the background** lets the colours of your picture fall on the build, so both fit together. Set it to 0 to keep the look's own light. It works with your own colour too.
 
 ## Save a copy without a background
 
@@ -35,10 +45,6 @@ In Advanced, open **Output** and raise **Fog and light beams**. Beams show best 
 2. Move **Sun compass angle** until the light comes from behind the build.
 3. Lower **Sun height** for longer beams.
 
-## Ground and floor
+## Studio floor
 
-Also under **Output**:
-
-- **Ground** puts grass, sand, snow, water or stone around the build, or nothing.
-- **Concrete studio floor** and **Floor reflection** control the studio floor. The floor shows when there is no ground.
-- **Background forest** adds trees far away, on grass and snow.
+In Advanced, open **Output**. **Studio floor** turns the floor on or off, and **Floor reflection** sets how shiny it is. The floor takes its colour from the background.

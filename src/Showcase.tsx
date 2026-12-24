@@ -97,10 +97,10 @@ export function Looks() {
   return (
     <div>
       <div className="flex flex-wrap items-end justify-between gap-4">
-        <h2 className="text-3xl font-semibold tracking-[-0.03em] sm:text-4xl">12 looks. One click.</h2>
+        <h2 className="text-3xl font-semibold tracking-[-0.03em] sm:text-4xl">6 looks. One click.</h2>
         <p className="max-w-sm text-zinc-400">Each one sets the light, the colours and the background. Change anything you like after that.</p>
       </div>
-      <ul className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+      <ul className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3">
         {home.looks.map(([file, name]) => (
           <li key={file} className="shot relative">
             <img src={img("look_" + file)} alt={"The same castle in the " + name + " look"} width={960} height={640} loading="lazy" decoding="async" className="block h-auto w-full" />
