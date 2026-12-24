@@ -49,7 +49,7 @@ export default function Home() {
         initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9, delay: 0.5, ease: [0.16, 1, 0.3, 1] }}
         className="relative mx-auto mt-6 max-w-5xl overflow-hidden rounded-xl border border-zinc-800 bg-zinc-900/40 shadow-2xl shadow-black/40"
       >
-        <img src="/shots/render.png" alt="A Minecraft castle rendered in the BUP workspace" width={1457} height={853} className="w-full" loading="lazy" />
+        <img src="/shots/render.png" alt="A Minecraft spawn island rendered and branded in the BUP workspace" width={1920} height={1013} className="w-full" loading="lazy" />
       </motion.div>
 
       <section id="features" className="pt-32">
@@ -59,12 +59,12 @@ export default function Home() {
       <section className="pt-16">
         <div className="grid gap-4 sm:grid-cols-2">
           <figure className="overflow-hidden rounded-xl border border-zinc-800 bg-zinc-900/40">
-            <img src="/shots/tools.png" alt="The palette swapper re-theming a build into mud and jungle blocks" width={1457} height={853} className="w-full" loading="lazy" />
+            <img src="/shots/tools.png" alt="The palette swapper re-theming a spawn platform into the Maroon nether palette" width={1920} height={981} className="w-full" loading="lazy" />
             <figcaption className="border-t border-zinc-800 px-4 py-3 text-sm text-zinc-400">Palette swapper — the same build in 27 themes.</figcaption>
           </figure>
           <figure className="overflow-hidden rounded-xl border border-zinc-800 bg-zinc-900/40">
-            <img src="/shots/app.png" alt="The BUP home screen with the getting-started checklist" width={1457} height={853} className="w-full" loading="lazy" />
-            <figcaption className="border-t border-zinc-800 px-4 py-3 text-sm text-zinc-400">Simple by default, ready the moment it opens.</figcaption>
+            <img src="/shots/convert.png" alt="The blueprint converter turning 22 builds into schematics at once" width={1920} height={1004} className="w-full" loading="lazy" />
+            <figcaption className="border-t border-zinc-800 px-4 py-3 text-sm text-zinc-400">Blueprint converter — whole folders at once, with thumbnails.</figcaption>
           </figure>
         </div>
       </section>
