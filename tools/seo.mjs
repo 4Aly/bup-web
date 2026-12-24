@@ -11,6 +11,7 @@ const today = new Date().toISOString().slice(0, 10);
 
 const pages = [
   { path: "/", priority: "1.0" },
+  { path: s.app.path, priority: "0.9" },
   ...s.legal.map((l) => ({ path: "/legal/" + l.slug, priority: "0.3" })),
 ];
 
@@ -27,8 +28,8 @@ const plans = s.plans.map((p) => "- " + p.name + ": " + p.price + (p.period ? " 
 
 const llms =
   "# " + s.name + "\n\n> " + s.full + ". " + s.tagline + "\n\n" +
-  "BUP is a Windows desktop app for Minecraft builders. It renders builds into trailer-style images and includes a growing toolbox: a palette swapper and a blueprint converter. It runs on your own PC and reads textures from your own copy of Minecraft.\n\n" +
-  "## Pages\n\n- [Home](" + base + "/): what BUP is and the plans.\n" +
+  "BUP is a web app for Minecraft builders. It runs in the browser at " + base + s.app.path + " with nothing to install. It renders builds into trailer-style images and includes a growing toolbox: a palette swapper and a blueprint converter. Rendering happens on the visitor's own graphics card (WebGPU, Chrome or Edge), and textures are read from their own copy of Minecraft. No files are uploaded.\n\n" +
+  "## Pages\n\n- [Home](" + base + "/): what BUP is and the plans.\n- [App](" + base + s.app.path + "): BUP itself.\n" +
   s.legal.map((l) => "- [" + l.label + "](" + base + "/legal/" + l.slug + ")").join("\n") +
   "\n\n## Plans\n\n" + plans + "\n\n## Full text\n\n- [llms-full.txt](" + base + "/llms-full.txt)\n";
 fs.writeFileSync(path.join(pub, "llms.txt"), llms);
@@ -44,7 +45,7 @@ const ld = JSON.stringify({
   "@graph": [
     { "@type": "Organization", name: s.name, alternateName: s.full, url: base, logo: base + "/icon-512.png" },
     { "@type": "WebSite", name: s.name, url: base },
-    { "@type": "SoftwareApplication", name: s.name, applicationCategory: "MultimediaApplication", operatingSystem: "Windows", softwareVersion: s.download?.version, downloadUrl: s.download?.url, offers: s.plans.filter((p) => p.price.startsWith("$")).map((p) => ({ "@type": "Offer", name: p.name, price: p.price.slice(1), priceCurrency: "USD" })) },
+    { "@type": "WebApplication", name: s.name, applicationCategory: "MultimediaApplication", operatingSystem: "Any", browserRequirements: "Requires a browser with WebGPU, such as Chrome or Edge", url: base + s.app.path, offers: s.plans.filter((p) => p.price.startsWith("$")).map((p) => ({ "@type": "Offer", name: p.name, price: p.price.slice(1), priceCurrency: "USD" })) },
   ],
 });
 const head =

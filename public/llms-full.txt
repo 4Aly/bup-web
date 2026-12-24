@@ -7,7 +7,7 @@ BUP is an independent project and not an official Minecraft product.
 ## Plans
 
 - Free: $0. Explore every tool and preview your renders. Includes every tool unlocked, live preview of any render, palette swapper and blueprint converter, your own schematics and textures.
-- Pro: $5 / month. Unlock final, full-quality exports and branding. Includes everything in free, save final renders as png, any size, branded thumbnails and backgrounds, keeps working offline for 7 days, cancel anytime.
+- Pro: $5 / month. Unlock final, full-quality exports and branding. Includes everything in free, save final renders as png, any size, branded thumbnails and backgrounds, nothing to install, just your licence key, cancel anytime.
 
 ---
 
@@ -15,19 +15,22 @@ BUP is an independent project and not an official Minecraft product.
 
 _Last updated: 24 December 2026_
 
-This policy explains what BUP collects and how it is used. BUP ("we", "us") is the Builders Utility Program — a Windows app and this website, [builders-utility.online](https://builders-utility.online). You can reach us on our Discord, linked in the footer.
+This policy explains what BUP collects and how it is used. BUP ("we", "us") is the Builders Utility Program — a web app and this website, both at [builders-utility.online](https://builders-utility.online). You can reach us on our Discord, linked in the footer.
 
 In short: your builds stay on your computer, we collect as little as possible, and we never sell your data.
 
 ## What we collect
 - **Support messages.** If you contact us (for example on Discord), we keep your messages and whatever contact details you choose to share, so we can help you.
 - **Subscription details.** If you subscribe, our payment provider Polar gives us the information needed to run your subscription and licence — such as your email address and whether your subscription is active. We do not receive your card details.
-- **Licence activation.** When you activate a licence key in the app, it sends your licence key, a randomly generated per-computer identifier, and a device label to the licence server so we can confirm your subscription and manage your activations.
+- **Licence activation.** When you activate a licence key in the app, your browser sends your licence key and a randomly generated label for that browser to Polar, our licence server, so we can confirm your subscription and manage your activations.
 - **Website logs.** Our host keeps standard technical logs (such as IP address, page requested and time) for a short period to keep the site running and secure.
 
 ## What we do not collect
-- **Your builds.** The schematics and Minecraft textures you open are read on your own computer. They are never uploaded to us.
+- **Your builds.** The schematics and Minecraft textures you open are read by your own browser, on your own computer. They are never uploaded to us.
 - **No tracking.** The website uses no advertising or tracking cookies and runs no analytics that identify you.
+
+## What stays in your browser
+The app keeps the files you add, your settings, your recent renders and your licence key in your browser's own storage, so they are there next time. This stays on your computer. Clearing the site data for builders-utility.online in your browser deletes all of it, so download the renders you want to keep.
 
 ## Payments
 Payments are handled by **Polar**, which acts as the merchant of record for your purchase. Your card and billing details are provided to Polar and are governed by [Polar's privacy policy](https://polar.sh/legal/privacy). We never see or store your full payment details.
@@ -38,7 +41,7 @@ We use it only to answer you, provide support, run and protect the service, and 
 ## Who we share it with
 We share information only with the services needed to run BUP, and only as far as needed:
 - **Polar** — payments, subscriptions and licence keys.
-- **GitHub Pages** — hosting this website and the app download.
+- **GitHub Pages** — hosting this website and the app.
 - **Discord** — our community and support.
 
 We may also disclose information if the law requires it, or to protect our rights and users.
@@ -61,15 +64,15 @@ We may update this policy. The date at the top shows when it last changed. Signi
 
 _Last updated: 24 December 2026_
 
-These terms are the agreement between you and BUP ("we", "us"), the maker of the Builders Utility Program — a Windows app and this website, [builders-utility.online](https://builders-utility.online). By downloading, installing or using BUP, you agree to these terms. If you do not agree, do not use BUP.
+These terms are the agreement between you and BUP ("we", "us"), the maker of the Builders Utility Program — a web app and this website, both at [builders-utility.online](https://builders-utility.online). By opening or using BUP, you agree to these terms. If you do not agree, do not use BUP.
 
 Your use of the app is also covered by the [End user licence agreement](/legal/eula).
 
 ## 1. What BUP is
-BUP is a desktop app that renders Minecraft builds and includes a set of builder tools. The website presents it and links to the download. BUP runs on your own computer.
+BUP is a web app that renders Minecraft builds and includes a set of builder tools. It runs in your browser and uses your own computer's graphics card, so it needs an up-to-date browser and suitable hardware. You can check that it works on your computer with the free previews before you subscribe.
 
 ## 2. Free and paid use
-BUP is free to download, and previewing your renders and using the tools is free. Saving final, full-quality renders and branding requires an active **Pro** subscription.
+BUP is free to open, and previewing your renders and using the tools is free. Saving final, full-quality renders and branding requires an active **Pro** subscription.
 
 ## 3. Subscriptions and billing
 - Pro is a recurring subscription. Payments, renewals, taxes and invoices are handled by **Polar**, which acts as the merchant of record for your purchase.
@@ -122,15 +125,15 @@ Questions about these terms? Reach us on our Discord, linked in the footer.
 
 _Last updated: 24 December 2026_
 
-This End User Licence Agreement ("EULA") is between you and BUP ("we", "us") and covers your use of the Builders Utility Program software (the "Software"). By installing or using the Software, you agree to this EULA. It works alongside our [Terms of service](/legal/terms).
+This End User Licence Agreement ("EULA") is between you and BUP ("we", "us") and covers your use of the Builders Utility Program software (the "Software"). By opening or using the Software, you agree to this EULA. It works alongside our [Terms of service](/legal/terms).
 
 ## 1. Licence we grant
-We grant you a personal, non-exclusive, non-transferable, revocable licence to install and use the Software on computers you own or control, for your own Minecraft building projects. Previewing renders and using the tools is free. Saving final, full-quality renders and branding requires an active Pro subscription and a valid licence key.
+We grant you a personal, non-exclusive, non-transferable, revocable licence to use the Software in browsers on computers you own or control, for your own Minecraft building projects. Previewing renders and using the tools is free. Saving final, full-quality renders and branding requires an active Pro subscription and a valid licence key.
 
 ## 2. Licence keys and activation
 - When you subscribe, you receive a licence key. You activate it in the app to unlock paid features.
-- Each key can be active on a limited number of computers at once. You can free a slot by deactivating a device from the app or your customer portal.
-- The app checks your licence online periodically to confirm the subscription is active, and keeps working offline for a short grace period between checks.
+- Each key can be active in a limited number of browsers at once. You can free a slot by removing the key in the app (Account) or in your customer portal.
+- The app checks your licence online periodically to confirm the subscription is active, and paid features keep working for a short grace period if the licence server cannot be reached.
 - Paid features stop working when your subscription ends or the key is revoked.
 
 ## 3. What you may not do

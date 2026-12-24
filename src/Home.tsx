@@ -3,7 +3,7 @@ import { motion } from "motion/react";
 import { ArrowRight } from "lucide-react";
 import { useGSAP } from "@gsap/react";
 import Features from "./Features";
-import Download from "./Download";
+import Launch from "./Launch";
 import Pricing from "./Pricing";
 import home from "./content/home.json";
 import BlockRain from "./BlockRain";
@@ -49,7 +49,7 @@ export default function Home() {
         initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9, delay: 0.5, ease: [0.16, 1, 0.3, 1] }}
         className="relative mx-auto mt-6 max-w-5xl overflow-hidden rounded-xl border border-zinc-800 bg-zinc-900/40 shadow-2xl shadow-black/40"
       >
-        <img src="/shots/render.png" alt="A Minecraft spawn island rendered and branded in the BUP workspace" width={1920} height={1013} className="w-full" loading="lazy" />
+        <img src="/shots/render.png" alt="A Minecraft spawn island rendered and branded in BUP" width={1920} height={1013} className="w-full" loading="lazy" />
       </motion.div>
 
       <section id="features" className="pt-32">
@@ -69,8 +69,8 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="download" className="pt-32">
-        <Download />
+      <section id="start" className="pt-32">
+        <Launch />
       </section>
 
       <section id="pricing" className="pt-32">

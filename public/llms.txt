@@ -2,11 +2,12 @@
 
 > Builders Utility Program. Render your Minecraft builds like a trailer.
 
-BUP is a Windows desktop app for Minecraft builders. It renders builds into trailer-style images and includes a growing toolbox: a palette swapper and a blueprint converter. It runs on your own PC and reads textures from your own copy of Minecraft.
+BUP is a web app for Minecraft builders. It runs in the browser at https://builders-utility.online/app/ with nothing to install. It renders builds into trailer-style images and includes a growing toolbox: a palette swapper and a blueprint converter. Rendering happens on the visitor's own graphics card (WebGPU, Chrome or Edge), and textures are read from their own copy of Minecraft. No files are uploaded.
 
 ## Pages
 
 - [Home](https://builders-utility.online/): what BUP is and the plans.
+- [App](https://builders-utility.online/app/): BUP itself.
 - [Privacy](https://builders-utility.online/legal/privacy)
 - [Terms](https://builders-utility.online/legal/terms)
 - [EULA](https://builders-utility.online/legal/eula)
@@ -15,7 +16,7 @@ BUP is a Windows desktop app for Minecraft builders. It renders builds into trai
 ## Plans
 
 - Free: $0. Explore every tool and preview your renders. Includes every tool unlocked, live preview of any render, palette swapper and blueprint converter, your own schematics and textures.
-- Pro: $5 / month. Unlock final, full-quality exports and branding. Includes everything in free, save final renders as png, any size, branded thumbnails and backgrounds, keeps working offline for 7 days, cancel anytime.
+- Pro: $5 / month. Unlock final, full-quality exports and branding. Includes everything in free, save final renders as png, any size, branded thumbnails and backgrounds, nothing to install, just your licence key, cancel anytime.
 
 ## Full text
 

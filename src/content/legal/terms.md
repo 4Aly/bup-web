@@ -2,15 +2,15 @@
 
 _Last updated: 24 December 2026_
 
-These terms are the agreement between you and BUP ("we", "us"), the maker of the Builders Utility Program — a Windows app and this website, [builders-utility.online](https://builders-utility.online). By downloading, installing or using BUP, you agree to these terms. If you do not agree, do not use BUP.
+These terms are the agreement between you and BUP ("we", "us"), the maker of the Builders Utility Program — a web app and this website, both at [builders-utility.online](https://builders-utility.online). By opening or using BUP, you agree to these terms. If you do not agree, do not use BUP.
 
 Your use of the app is also covered by the [End user licence agreement](/legal/eula).
 
 ## 1. What BUP is
-BUP is a desktop app that renders Minecraft builds and includes a set of builder tools. The website presents it and links to the download. BUP runs on your own computer.
+BUP is a web app that renders Minecraft builds and includes a set of builder tools. It runs in your browser and uses your own computer's graphics card, so it needs an up-to-date browser and suitable hardware. You can check that it works on your computer with the free previews before you subscribe.
 
 ## 2. Free and paid use
-BUP is free to download, and previewing your renders and using the tools is free. Saving final, full-quality renders and branding requires an active **Pro** subscription.
+BUP is free to open, and previewing your renders and using the tools is free. Saving final, full-quality renders and branding requires an active **Pro** subscription.
 
 ## 3. Subscriptions and billing
 - Pro is a recurring subscription. Payments, renewals, taxes and invoices are handled by **Polar**, which acts as the merchant of record for your purchase.

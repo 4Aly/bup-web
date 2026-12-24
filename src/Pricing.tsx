@@ -6,6 +6,7 @@ import { SpotlightCard } from "./components/ui/spotlight-card";
 import { Button } from "./components/ui/button";
 import { cn } from "./lib/utils";
 import pricing from "./content/pricing.json";
+import settings from "./content/settings.json";
 
 export default function Pricing() {
   const root = useRef<HTMLDivElement>(null);
@@ -35,7 +36,7 @@ export default function Pricing() {
                 ))}
               </ul>
               <div className="mt-auto pt-8">{(() => {
-                const href = p.href || "#download";
+                const href = p.href || settings.app.path;
                 const internal = href.startsWith("#") || href.startsWith("/");
                 return (
                   <Button asChild variant={p.recommended ? "default" : "outline"} className="w-full">

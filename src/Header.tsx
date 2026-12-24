@@ -49,7 +49,7 @@ export default function Header() {
             <span className="hidden sm:inline">Join Discord</span>
           </a>
           <Button asChild size="sm">
-            <Link to="/#download">Download</Link>
+            <a href={settings.app.path}>Open app</a>
           </Button>
         </div>
       </div>

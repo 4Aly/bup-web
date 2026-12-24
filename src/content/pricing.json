@@ -14,8 +14,8 @@
         "Palette swapper and blueprint converter",
         "Your own schematics and textures"
       ],
-      "cta": "Download for Windows",
-      "href": "#download"
+      "cta": "Open BUP",
+      "href": "/app/"
     },
     {
       "name": "Pro",
@@ -26,7 +26,7 @@
         "Everything in Free",
         "Save final renders as PNG, any size",
         "Branded thumbnails and backgrounds",
-        "Keeps working offline for 7 days",
+        "Nothing to install, just your licence key",
         "Cancel anytime"
       ],
       "cta": "Subscribe",

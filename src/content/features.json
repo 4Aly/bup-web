@@ -1,7 +1,7 @@
 {
   "eyebrow": "What it does",
-  "title": "A render studio and a toolbox, in one app.",
-  "text": "Everything runs on your own PC. No uploads, no queue, no waiting on a server.",
+  "title": "A render studio and a toolbox, in one tab.",
+  "text": "Everything runs on your own computer, inside your browser. No install, no uploads, no queue.",
   "items": [
     {
       "icon": "film",
@@ -21,7 +21,7 @@
     {
       "icon": "grid",
       "title": "Your real block textures",
-      "text": "Previews use the real textures from your own Minecraft install. Nothing from the game is shipped with the app or uploaded anywhere."
+      "text": "Previews use the real textures from your own copy of Minecraft. Nothing from the game is shipped with the app, and nothing is uploaded."
     },
     {
       "icon": "sliders",

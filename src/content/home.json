@@ -1,12 +1,12 @@
 {
   "hero": {
-    "badge": "Free to try · Windows",
+    "badge": "Free to try · In your browser",
     "titleLead": "Render your builds like a",
     "titleWord": "trailer.",
-    "text": "BUP is a desktop app that turns your Minecraft builds into cinematic renders, then hands you a growing toolbox made for builders. It runs on your own PC, and your schematics never leave it.",
+    "text": "BUP is a web app that turns your Minecraft builds into cinematic renders, then hands you a growing toolbox made for builders. It runs on your own graphics card, right in the browser, and your schematics never leave your computer.",
     "cta": {
-      "label": "Download for Windows",
-      "href": "#download"
+      "label": "Open BUP",
+      "href": "/app/"
     },
     "cta2": {
       "label": "See what it does",
@@ -15,8 +15,8 @@
   },
   "cta": {
     "title": "Your build deserves a better screenshot.",
-    "text": "Download BUP and turn your next build into a render worth posting.",
-    "label": "Download for Windows",
-    "href": "#download"
+    "text": "Open BUP and turn your next build into a render worth posting.",
+    "label": "Open BUP",
+    "href": "/app/"
   }
 }

@@ -2,15 +2,15 @@
 
 _Last updated: 24 December 2026_
 
-This End User Licence Agreement ("EULA") is between you and BUP ("we", "us") and covers your use of the Builders Utility Program software (the "Software"). By installing or using the Software, you agree to this EULA. It works alongside our [Terms of service](/legal/terms).
+This End User Licence Agreement ("EULA") is between you and BUP ("we", "us") and covers your use of the Builders Utility Program software (the "Software"). By opening or using the Software, you agree to this EULA. It works alongside our [Terms of service](/legal/terms).
 
 ## 1. Licence we grant
-We grant you a personal, non-exclusive, non-transferable, revocable licence to install and use the Software on computers you own or control, for your own Minecraft building projects. Previewing renders and using the tools is free. Saving final, full-quality renders and branding requires an active Pro subscription and a valid licence key.
+We grant you a personal, non-exclusive, non-transferable, revocable licence to use the Software in browsers on computers you own or control, for your own Minecraft building projects. Previewing renders and using the tools is free. Saving final, full-quality renders and branding requires an active Pro subscription and a valid licence key.
 
 ## 2. Licence keys and activation
 - When you subscribe, you receive a licence key. You activate it in the app to unlock paid features.
-- Each key can be active on a limited number of computers at once. You can free a slot by deactivating a device from the app or your customer portal.
-- The app checks your licence online periodically to confirm the subscription is active, and keeps working offline for a short grace period between checks.
+- Each key can be active in a limited number of browsers at once. You can free a slot by removing the key in the app (Account) or in your customer portal.
+- The app checks your licence online periodically to confirm the subscription is active, and paid features keep working for a short grace period if the licence server cannot be reached.
 - Paid features stop working when your subscription ends or the key is revoked.
 
 ## 3. What you may not do

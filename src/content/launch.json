@@ -1,0 +1,12 @@
+{
+  "eyebrow": "Get started",
+  "title": "Open it and start rendering.",
+  "text": "BUP runs in your browser, so there is nothing to download or install. Previews are always free; a subscription unlocks final renders and branding.",
+  "requirements": [
+    "An up-to-date Chrome or Edge on a computer",
+    "Hardware acceleration turned on in the browser. BUP shows you how if it's off",
+    "Your own copy of Minecraft: Java Edition, so BUP can read its textures",
+    "A dedicated graphics card is recommended for the fastest renders"
+  ],
+  "note": "Your schematics and textures are opened by your own browser and are never uploaded."
+}

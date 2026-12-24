@@ -2,19 +2,22 @@
 
 _Last updated: 24 December 2026_
 
-This policy explains what BUP collects and how it is used. BUP ("we", "us") is the Builders Utility Program — a Windows app and this website, [builders-utility.online](https://builders-utility.online). You can reach us on our Discord, linked in the footer.
+This policy explains what BUP collects and how it is used. BUP ("we", "us") is the Builders Utility Program — a web app and this website, both at [builders-utility.online](https://builders-utility.online). You can reach us on our Discord, linked in the footer.
 
 In short: your builds stay on your computer, we collect as little as possible, and we never sell your data.
 
 ## What we collect
 - **Support messages.** If you contact us (for example on Discord), we keep your messages and whatever contact details you choose to share, so we can help you.
 - **Subscription details.** If you subscribe, our payment provider Polar gives us the information needed to run your subscription and licence — such as your email address and whether your subscription is active. We do not receive your card details.
-- **Licence activation.** When you activate a licence key in the app, it sends your licence key, a randomly generated per-computer identifier, and a device label to the licence server so we can confirm your subscription and manage your activations.
+- **Licence activation.** When you activate a licence key in the app, your browser sends your licence key and a randomly generated label for that browser to Polar, our licence server, so we can confirm your subscription and manage your activations.
 - **Website logs.** Our host keeps standard technical logs (such as IP address, page requested and time) for a short period to keep the site running and secure.
 
 ## What we do not collect
-- **Your builds.** The schematics and Minecraft textures you open are read on your own computer. They are never uploaded to us.
+- **Your builds.** The schematics and Minecraft textures you open are read by your own browser, on your own computer. They are never uploaded to us.
 - **No tracking.** The website uses no advertising or tracking cookies and runs no analytics that identify you.
+
+## What stays in your browser
+The app keeps the files you add, your settings, your recent renders and your licence key in your browser's own storage, so they are there next time. This stays on your computer. Clearing the site data for builders-utility.online in your browser deletes all of it, so download the renders you want to keep.
 
 ## Payments
 Payments are handled by **Polar**, which acts as the merchant of record for your purchase. Your card and billing details are provided to Polar and are governed by [Polar's privacy policy](https://polar.sh/legal/privacy). We never see or store your full payment details.
@@ -25,7 +28,7 @@ We use it only to answer you, provide support, run and protect the service, and 
 ## Who we share it with
 We share information only with the services needed to run BUP, and only as far as needed:
 - **Polar** — payments, subscriptions and licence keys.
-- **GitHub Pages** — hosting this website and the app download.
+- **GitHub Pages** — hosting this website and the app.
 - **Discord** — our community and support.
 
 We may also disclose information if the law requires it, or to protect our rights and users.
