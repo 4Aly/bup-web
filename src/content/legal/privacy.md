@@ -1,30 +1,43 @@
 # Privacy policy
 
-This is a draft policy for BUP, the website and the Windows app. Replace it with reviewed text before launch.
+_Last updated: 24 December 2026_
+
+This policy explains what BUP collects and how it is used. BUP ("we", "us") is the Builders Utility Program — a Windows app and this website, [builders-utility.online](https://builders-utility.online). You can reach us on our Discord, linked in the footer.
+
+In short: your builds stay on your computer, we collect as little as possible, and we never sell your data.
 
 ## What we collect
-We collect only what you send us. That means the name and contact details you put in a ticket and the messages in that conversation.
-
-## Your builds
-BUP is a desktop app. The schematic files and Minecraft textures you open are read on your own computer and are never uploaded to us.
-
-## Payments
-If you subscribe, payment is handled by Polar, our payment processor. Your card details go to Polar, not to us. We receive only what we need to manage your subscription and license, such as your email and subscription status.
-
-## Licensing
-When you activate a license key, the app contacts the license server to check that your subscription is active. This sends your license key and a per-computer identifier. It does not send your builds.
+- **Support messages.** If you contact us (for example on Discord), we keep your messages and whatever contact details you choose to share, so we can help you.
+- **Subscription details.** If you subscribe, our payment provider Polar gives us the information needed to run your subscription and licence — such as your email address and whether your subscription is active. We do not receive your card details.
+- **Licence activation.** When you activate a licence key in the app, it sends your licence key, a randomly generated per-computer identifier, and a device label to the licence server so we can confirm your subscription and manage your activations.
+- **Website logs.** Our host keeps standard technical logs (such as IP address, page requested and time) for a short period to keep the site running and secure.
 
 ## What we do not collect
-The website sets no tracking cookies and runs no advertising scripts. Server logs keep the usual technical data (IP address, page, time) for a short period to keep the site running and safe.
+- **Your builds.** The schematics and Minecraft textures you open are read on your own computer. They are never uploaded to us.
+- **No tracking.** The website uses no advertising or tracking cookies and runs no analytics that identify you.
 
-## How we use it
-Your details are used to answer you, give support and manage your subscription. We do not sell them.
+## Payments
+Payments are handled by **Polar**, which acts as the merchant of record for your purchase. Your card and billing details are provided to Polar and are governed by [Polar's privacy policy](https://polar.sh/legal/privacy). We never see or store your full payment details.
 
-## Sharing
-We share data only with the services needed to run the project, such as hosting, payments and chat, and when the law requires it.
+## How we use your information
+We use it only to answer you, provide support, run and protect the service, and manage your subscription and licence. We do not sell your information or use it for advertising.
+
+## Who we share it with
+We share information only with the services needed to run BUP, and only as far as needed:
+- **Polar** — payments, subscriptions and licence keys.
+- **GitHub Pages** — hosting this website and the app download.
+- **Discord** — our community and support.
+
+We may also disclose information if the law requires it, or to protect our rights and users.
+
+## Keeping and deleting data
+We keep information only as long as we need it for the purposes above, then delete it. If you cancel and ask us to, we will remove the personal data we hold about you, except anything we must keep by law.
 
 ## Your rights
-You can ask to see, correct or delete what we hold about you. Write to us through the contact details in the footer.
+You can ask to see, correct or delete the personal data we hold about you. Contact us on Discord (link in the footer) and we will respond within a reasonable time.
+
+## Children
+BUP is not directed at children under 13, and we do not knowingly collect their data.
 
 ## Changes
-We may update this page. The date at the top shows when it last changed.
+We may update this policy. The date at the top shows when it last changed. Significant changes will be announced on our Discord.

@@ -13,79 +13,157 @@ BUP is an independent project and not an official Minecraft product.
 
 # Privacy policy
 
-This is a draft policy for BUP, the website and the Windows app. Replace it with reviewed text before launch.
+_Last updated: 24 December 2026_
+
+This policy explains what BUP collects and how it is used. BUP ("we", "us") is the Builders Utility Program — a Windows app and this website, [builders-utility.online](https://builders-utility.online). You can reach us on our Discord, linked in the footer.
+
+In short: your builds stay on your computer, we collect as little as possible, and we never sell your data.
 
 ## What we collect
-We collect only what you send us. That means the name and contact details you put in a ticket and the messages in that conversation.
-
-## Your builds
-BUP is a desktop app. The schematic files and Minecraft textures you open are read on your own computer and are never uploaded to us.
-
-## Payments
-If you subscribe, payment is handled by Polar, our payment processor. Your card details go to Polar, not to us. We receive only what we need to manage your subscription and license, such as your email and subscription status.
-
-## Licensing
-When you activate a license key, the app contacts the license server to check that your subscription is active. This sends your license key and a per-computer identifier. It does not send your builds.
+- **Support messages.** If you contact us (for example on Discord), we keep your messages and whatever contact details you choose to share, so we can help you.
+- **Subscription details.** If you subscribe, our payment provider Polar gives us the information needed to run your subscription and licence — such as your email address and whether your subscription is active. We do not receive your card details.
+- **Licence activation.** When you activate a licence key in the app, it sends your licence key, a randomly generated per-computer identifier, and a device label to the licence server so we can confirm your subscription and manage your activations.
+- **Website logs.** Our host keeps standard technical logs (such as IP address, page requested and time) for a short period to keep the site running and secure.
 
 ## What we do not collect
-The website sets no tracking cookies and runs no advertising scripts. Server logs keep the usual technical data (IP address, page, time) for a short period to keep the site running and safe.
+- **Your builds.** The schematics and Minecraft textures you open are read on your own computer. They are never uploaded to us.
+- **No tracking.** The website uses no advertising or tracking cookies and runs no analytics that identify you.
 
-## How we use it
-Your details are used to answer you, give support and manage your subscription. We do not sell them.
+## Payments
+Payments are handled by **Polar**, which acts as the merchant of record for your purchase. Your card and billing details are provided to Polar and are governed by [Polar's privacy policy](https://polar.sh/legal/privacy). We never see or store your full payment details.
 
-## Sharing
-We share data only with the services needed to run the project, such as hosting, payments and chat, and when the law requires it.
+## How we use your information
+We use it only to answer you, provide support, run and protect the service, and manage your subscription and licence. We do not sell your information or use it for advertising.
+
+## Who we share it with
+We share information only with the services needed to run BUP, and only as far as needed:
+- **Polar** — payments, subscriptions and licence keys.
+- **GitHub Pages** — hosting this website and the app download.
+- **Discord** — our community and support.
+
+We may also disclose information if the law requires it, or to protect our rights and users.
+
+## Keeping and deleting data
+We keep information only as long as we need it for the purposes above, then delete it. If you cancel and ask us to, we will remove the personal data we hold about you, except anything we must keep by law.
 
 ## Your rights
-You can ask to see, correct or delete what we hold about you. Write to us through the contact details in the footer.
+You can ask to see, correct or delete the personal data we hold about you. Contact us on Discord (link in the footer) and we will respond within a reasonable time.
+
+## Children
+BUP is not directed at children under 13, and we do not knowingly collect their data.
 
 ## Changes
-We may update this page. The date at the top shows when it last changed.
+We may update this policy. The date at the top shows when it last changed. Significant changes will be announced on our Discord.
 
 ---
 
 # Terms of service
 
-This is a draft for BUP, the website and the Windows app. Replace it with reviewed text before launch.
+_Last updated: 24 December 2026_
 
-## 1. Using BUP
-You may use the website and the app for your own Minecraft builds. Do not misuse them, try to break them, or open files you have no right to use.
+These terms are the agreement between you and BUP ("we", "us"), the maker of the Builders Utility Program — a Windows app and this website, [builders-utility.online](https://builders-utility.online). By downloading, installing or using BUP, you agree to these terms. If you do not agree, do not use BUP.
 
-## 2. Your files
-You keep all rights to the builds you open. The app reads them on your own computer and we do not store them. Renders you make are yours.
+Your use of the app is also covered by the [End user licence agreement](/legal/eula).
 
-## 3. Subscriptions
-Some features need an active subscription. Payments and renewals are handled by Polar, our payment processor. You can cancel at any time from your customer portal; your paid features stay until the end of the paid period.
+## 1. What BUP is
+BUP is a desktop app that renders Minecraft builds and includes a set of builder tools. The website presents it and links to the download. BUP runs on your own computer.
 
-## 4. Availability
-BUP is in active development. Features may change, move or stop working without notice.
+## 2. Free and paid use
+BUP is free to download, and previewing your renders and using the tools is free. Saving final, full-quality renders and branding requires an active **Pro** subscription.
 
-## 5. No warranty
-BUP is provided as is. We are not liable for lost data, downtime or results that differ from what you expected.
+## 3. Subscriptions and billing
+- Pro is a recurring subscription. Payments, renewals, taxes and invoices are handled by **Polar**, which acts as the merchant of record for your purchase.
+- Your subscription renews automatically each period until you cancel.
+- You can **cancel at any time** from your Polar customer portal. Your paid features stay active until the end of the period you have already paid for.
+- If we change the price, we will give notice beforehand, and the new price applies from your next renewal.
 
-## 6. Not affiliated
-BUP is an independent project. It is not an official Minecraft product and is not affiliated with Mojang Studios or Microsoft.
+## 4. Refunds
+Refunds are handled by Polar under its policies and any rights you have under the law of your country. To request one, use your Polar customer portal or contact us on Discord.
 
-## 7. Changes
-We may update these terms. Using BUP after a change means you accept it.
+## 5. Your licence
+Your right to use the software is set out in the [End user licence agreement](/legal/eula). In short: it is a personal licence to use BUP for your own projects, and the paid features work while your subscription is active.
+
+## 6. Acceptable use
+Do not misuse BUP. In particular, do not try to break, disrupt or probe the app, website or licence server; do not work around the licensing; do not reuse, resell or redistribute the software; and do not open files you have no right to use.
+
+## 7. Your builds
+You keep all rights to the builds you open and the renders you create. BUP reads your files on your own computer; we do not store them or claim any rights to them.
+
+## 8. Availability and changes
+BUP is in active development. Features may change, be added, moved or removed, and the service may be unavailable at times. We may update or discontinue parts of BUP.
+
+## 9. No warranty
+BUP is provided "as is" and "as available", without warranties of any kind. We do not promise it will be error-free, uninterrupted, or produce any particular result.
+
+## 10. Limitation of liability
+To the extent the law allows, we are not liable for lost data, lost profits, downtime, or any indirect or consequential loss arising from your use of BUP. Nothing in these terms limits any liability that cannot be limited by law.
+
+## 11. Not affiliated with Minecraft
+BUP is an independent project. It is not an official Minecraft product and is not approved by or associated with Mojang Studios or Microsoft. Minecraft is a trademark of Mojang Studios.
+
+## 12. Third-party services
+BUP relies on services such as Polar, GitHub and Discord. Your use of those services is also subject to their own terms.
+
+## 13. Termination
+You may stop using BUP at any time. We may suspend or end your access if you break these terms. Sections that by their nature should survive (such as licensing, disclaimers and liability) continue to apply.
+
+## 14. Governing law
+These terms are governed by the laws of the Arab Republic of Egypt, without regard to conflict-of-law rules. Mandatory consumer protections of your own country of residence still apply.
+
+## 15. Changes to these terms
+We may update these terms. The date at the top shows when they last changed. If you keep using BUP after a change, you accept the updated terms.
+
+## 16. Contact
+Questions about these terms? Reach us on our Discord, linked in the footer.
 
 ---
 
-# End user license agreement
+# End user licence agreement
 
-This is a draft agreement for BUP tools and downloads. Replace it with reviewed text before launch.
+_Last updated: 24 December 2026_
 
-## 1. What you get
-You receive a personal, non-exclusive and non-transferable license to use BUP tools for your own builds and projects.
+This End User Licence Agreement ("EULA") is between you and BUP ("we", "us") and covers your use of the Builders Utility Program software (the "Software"). By installing or using the Software, you agree to this EULA. It works alongside our [Terms of service](/legal/terms).
 
-## 2. What you may not do
-You may not sell, resell, rent, sublicense or pass on BUP tools, in whole or in part. Do not claim that you made them.
+## 1. Licence we grant
+We grant you a personal, non-exclusive, non-transferable, revocable licence to install and use the Software on computers you own or control, for your own Minecraft building projects. Previewing renders and using the tools is free. Saving final, full-quality renders and branding requires an active Pro subscription and a valid licence key.
 
-## 3. Credit
-Credit and license notices must stay in place.
+## 2. Licence keys and activation
+- When you subscribe, you receive a licence key. You activate it in the app to unlock paid features.
+- Each key can be active on a limited number of computers at once. You can free a slot by deactivating a device from the app or your customer portal.
+- The app checks your licence online periodically to confirm the subscription is active, and keeps working offline for a short grace period between checks.
+- Paid features stop working when your subscription ends or the key is revoked.
 
-## 4. Support and liability
-Tools are delivered as is. We are not liable for lost data or third party services.
+## 3. What you may not do
+You may not, except where the law expressly allows:
+- copy, sell, resell, rent, lend, sublicense, distribute or otherwise make the Software available to others;
+- reverse engineer, decompile or disassemble the Software, or try to derive its source code;
+- work around, disable or tamper with the licensing or activation;
+- remove or alter any copyright, trademark or licence notices; or
+- claim that you created the Software.
 
-## 5. Breaking this agreement
-If you break it, your license ends at once.
+## 4. Ownership
+The Software is licensed, not sold. We and our licensors keep all rights, title and interest in the Software. This EULA gives you no rights to our names, logos or trademarks. Minecraft and its assets belong to Mojang Studios; textures shown in the app are read from your own copy of the game and are not provided by us.
+
+## 5. Your content
+You keep all rights to the builds you open and the renders you create with the Software.
+
+## 6. Updates
+We may provide updates to the Software. Updates are covered by this EULA unless they come with their own terms.
+
+## 7. Third-party and open-source components
+The Software includes third-party and open-source components, which remain under their own licences. These are listed on the [Credits and licences](/legal/credits) page.
+
+## 8. Term and termination
+This licence lasts until terminated. It ends automatically if you break this EULA. Your access to paid features also ends when your subscription ends. On termination you must stop using the Software; you may keep renders you have already created.
+
+## 9. No warranty
+The Software is provided "as is", without warranty of any kind. We do not warrant that it will be error-free, uninterrupted, or fit for a particular purpose.
+
+## 10. Limitation of liability
+To the extent the law allows, we are not liable for any lost data, lost profits, or indirect or consequential damages arising from your use of the Software. Nothing here limits liability that cannot be limited by law.
+
+## 11. Governing law
+This EULA is governed by the laws of the Arab Republic of Egypt, without regard to conflict-of-law rules. Mandatory protections of your own country of residence still apply.
+
+## 12. Contact
+Questions about this agreement? Reach us on our Discord, linked in the footer.
