@@ -1,0 +1,91 @@
+# BUP (Builders Utility Program)
+
+Render your Minecraft builds like a trailer.
+
+BUP is an independent project and not an official Minecraft product.
+
+## Plans
+
+- Free: $0. Explore every tool and preview your renders. Includes every tool unlocked, live preview of any render, palette swapper and blueprint converter, your own schematics and textures.
+- Pro: $5 / month. Unlock final, full-quality exports and branding. Includes everything in free, save final renders as png, any size, branded thumbnails and backgrounds, keeps working offline for 7 days, cancel anytime.
+
+---
+
+# Privacy policy
+
+This is a draft policy for BUP, the website and the Windows app. Replace it with reviewed text before launch.
+
+## What we collect
+We collect only what you send us. That means the name and contact details you put in a ticket and the messages in that conversation.
+
+## Your builds
+BUP is a desktop app. The schematic files and Minecraft textures you open are read on your own computer and are never uploaded to us.
+
+## Payments
+If you subscribe, payment is handled by Polar, our payment processor. Your card details go to Polar, not to us. We receive only what we need to manage your subscription and license, such as your email and subscription status.
+
+## Licensing
+When you activate a license key, the app contacts the license server to check that your subscription is active. This sends your license key and a per-computer identifier. It does not send your builds.
+
+## What we do not collect
+The website sets no tracking cookies and runs no advertising scripts. Server logs keep the usual technical data (IP address, page, time) for a short period to keep the site running and safe.
+
+## How we use it
+Your details are used to answer you, give support and manage your subscription. We do not sell them.
+
+## Sharing
+We share data only with the services needed to run the project, such as hosting, payments and chat, and when the law requires it.
+
+## Your rights
+You can ask to see, correct or delete what we hold about you. Write to us through the contact details in the footer.
+
+## Changes
+We may update this page. The date at the top shows when it last changed.
+
+---
+
+# Terms of service
+
+This is a draft for BUP, the website and the Windows app. Replace it with reviewed text before launch.
+
+## 1. Using BUP
+You may use the website and the app for your own Minecraft builds. Do not misuse them, try to break them, or open files you have no right to use.
+
+## 2. Your files
+You keep all rights to the builds you open. The app reads them on your own computer and we do not store them. Renders you make are yours.
+
+## 3. Subscriptions
+Some features need an active subscription. Payments and renewals are handled by Polar, our payment processor. You can cancel at any time from your customer portal; your paid features stay until the end of the paid period.
+
+## 4. Availability
+BUP is in active development. Features may change, move or stop working without notice.
+
+## 5. No warranty
+BUP is provided as is. We are not liable for lost data, downtime or results that differ from what you expected.
+
+## 6. Not affiliated
+BUP is an independent project. It is not an official Minecraft product and is not affiliated with Mojang Studios or Microsoft.
+
+## 7. Changes
+We may update these terms. Using BUP after a change means you accept it.
+
+---
+
+# End user license agreement
+
+This is a draft agreement for BUP tools and downloads. Replace it with reviewed text before launch.
+
+## 1. What you get
+You receive a personal, non-exclusive and non-transferable license to use BUP tools for your own builds and projects.
+
+## 2. What you may not do
+You may not sell, resell, rent, sublicense or pass on BUP tools, in whole or in part. Do not claim that you made them.
+
+## 3. Credit
+Credit and license notices must stay in place.
+
+## 4. Support and liability
+Tools are delivered as is. We are not liable for lost data or third party services.
+
+## 5. Breaking this agreement
+If you break it, your license ends at once.

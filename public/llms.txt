@@ -1,0 +1,22 @@
+# BUP
+
+> Builders Utility Program. Render your Minecraft builds like a trailer.
+
+BUP is a Windows desktop app for Minecraft builders. It renders builds into trailer-style images and includes a growing toolbox: a palette swapper and a blueprint converter. It runs on your own PC and reads textures from your own copy of Minecraft.
+
+## Pages
+
+- [Home](https://bup.example/): what BUP is and the plans.
+- [Privacy](https://bup.example/legal/privacy)
+- [Terms](https://bup.example/legal/terms)
+- [EULA](https://bup.example/legal/eula)
+- [Credits and licenses](https://bup.example/legal/credits)
+
+## Plans
+
+- Free: $0. Explore every tool and preview your renders. Includes every tool unlocked, live preview of any render, palette swapper and blueprint converter, your own schematics and textures.
+- Pro: $5 / month. Unlock final, full-quality exports and branding. Includes everything in free, save final renders as png, any size, branded thumbnails and backgrounds, keeps working offline for 7 days, cancel anytime.
+
+## Full text
+
+- [llms-full.txt](https://bup.example/llms-full.txt)

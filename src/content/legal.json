@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "privacy",
+    "label": "Privacy"
+  },
+  {
+    "slug": "terms",
+    "label": "Terms"
+  },
+  {
+    "slug": "eula",
+    "label": "EULA"
+  },
+  {
+    "slug": "credits",
+    "label": "Credits and licenses"
+  }
+]

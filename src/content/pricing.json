@@ -1,0 +1,37 @@
+{
+  "eyebrow": "Pricing",
+  "title": "Start free. Upgrade when you're ready to export.",
+  "text": "Try every tool with free previews. Subscribe when you want to save final, full-quality renders.",
+  "plans": [
+    {
+      "name": "Free",
+      "text": "Explore every tool and preview your renders.",
+      "price": "$0",
+      "period": "",
+      "features": [
+        "Every tool unlocked",
+        "Live preview of any render",
+        "Palette swapper and blueprint converter",
+        "Your own schematics and textures"
+      ],
+      "cta": "Download for Windows",
+      "href": "#download"
+    },
+    {
+      "name": "Pro",
+      "text": "Unlock final, full-quality exports and branding.",
+      "price": "$5",
+      "period": "/ month",
+      "features": [
+        "Everything in Free",
+        "Save final renders as PNG, any size",
+        "Branded thumbnails and backgrounds",
+        "Keeps working offline for 7 days",
+        "Cancel anytime"
+      ],
+      "cta": "Subscribe",
+      "recommended": true,
+      "href": ""
+    }
+  ]
+}

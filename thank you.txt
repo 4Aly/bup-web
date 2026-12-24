@@ -1,0 +1,13 @@
+Thank you, 4aly.
+
+Thanks for trusting sheduxdev works with the BUP website, and for the freedom you gave on the design.
+
+Everything you need is in this archive. README.md explains how to run it and where to edit your content. LICENSE.md and EULA.md cover how the work may be used.
+
+Replace the placeholder prices, the site address, the Discord link and the legal pages with your real ones before you launch. They live in src/content.
+
+If anything breaks or you want a change, message me on Discord and I will help.
+
+Good luck with BUP.
+
+sheduxdev works

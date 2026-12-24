@@ -1,0 +1,20 @@
+{
+  "name": "BUP",
+  "full": "Builders Utility Program",
+  "tagline": "Render your Minecraft builds like a trailer.",
+  "contact": [
+    {
+      "label": "Discord",
+      "value": "discord.gg/placeholder",
+      "href": "https://discord.gg/placeholder"
+    }
+  ],
+  "download": {
+    "url": "https://github.com/4Aly/bup-web/releases/latest",
+    "version": "0.10.0",
+    "size": "189 MB",
+    "os": "Windows 10 & 11 · 64-bit"
+  },
+  "url": "https://bup.example",
+  "description": "BUP, the Builders Utility Program. A Windows app that turns your Minecraft builds into cinematic renders, with a growing toolbox of tools made for builders."
+}
