@@ -9,7 +9,6 @@
   },
   "covers": [
     { "file": "cover_essentials", "label": "Spawn Essentials", "note": "Purple background, glowing text" },
-    { "file": "cover_crystals", "label": "Crystals spawn", "note": "Text behind the build" },
     { "file": "cover_santa", "label": "Santa spawn", "note": "Text behind the build, soft glow" },
     { "file": "cover_domes", "label": "Grand domes", "note": "Blue background, smooth studio floor" },
     { "file": "cover_mushroom", "label": "Mushroom arena", "note": "Blue background, smooth studio floor" },
