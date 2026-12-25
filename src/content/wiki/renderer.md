@@ -17,7 +17,7 @@ The renderer has three parts: your files on the left, the picture in the middle 
 
 - **Image** and **No background** switch between the picture and the cutout, when there is one.
 - In Advanced mode, a list sets how sharp previews are: **Fast**, **Balanced** or **Sharp**. Fast suits large builds and slower cards.
-- In Advanced mode, **Auto preview** updates the picture after each change. When it is off, press **Preview** yourself. In Simple mode the picture always follows your changes.
+- In Advanced mode, **Auto preview** updates the picture after each change. It is on to begin with. When it is off, press **Preview** yourself. In Simple mode the picture always follows your changes.
 
 ## Find a good angle
 
