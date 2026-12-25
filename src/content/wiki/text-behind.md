@@ -15,6 +15,10 @@ Large text between the background and the build, with the build standing in fron
 
 It works on its own. You don't have to turn on the title and logo.
 
+## More than one line
+
+Press **Add line** under the text for another line below it, up to four in total. Each line has its own **Width** and **Letter height**, so a long word can sit neatly under a short one. **Space between lines** moves them closer or further apart. Font, colour, glow and position apply to all lines. The **X** next to a line removes it.
+
 ## Settings that look good
 
 The picture above uses:
