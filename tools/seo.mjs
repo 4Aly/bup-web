@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -54,11 +55,13 @@ const ld = JSON.stringify({
     { "@type": "WebApplication", name: s.name, applicationCategory: "MultimediaApplication", operatingSystem: "Any", browserRequirements: "Requires a browser with WebGPU, such as Chrome or Edge", url: base + s.app.path, offers: s.plans.filter((p) => p.price.startsWith("$")).map((p) => ({ "@type": "Offer", name: p.name, price: p.price.slice(1), priceCurrency: "USD" })) },
   ],
 });
+// Discord and others keep a preview picture by its address, so a new picture needs a new one.
+const card = base + "/og.png?v=" + createHash("sha256").update(fs.readFileSync(path.join(pub, "og.png"))).digest("hex").slice(0, 8);
 const head =
   '    <link rel="canonical" href="' + base + '/" />\n' +
   '    <meta property="og:type" content="website" />\n    <meta property="og:site_name" content="' + s.name + '" />\n    <meta property="og:title" content="' + s.name + " | " + s.full + '" />\n' +
-  '    <meta property="og:description" content="' + s.tagline + '" />\n    <meta property="og:url" content="' + base + '/" />\n    <meta property="og:image" content="' + base + '/og.png" />\n' +
-  '    <meta name="twitter:card" content="summary_large_image" />\n    <meta name="twitter:image" content="' + base + '/og.png" />\n' +
+  '    <meta property="og:description" content="' + s.tagline + '" />\n    <meta property="og:url" content="' + base + '/" />\n    <meta property="og:image" content="' + card + '" />\n' +
+  '    <meta name="twitter:card" content="summary_large_image" />\n    <meta name="twitter:image" content="' + card + '" />\n' +
   '    <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt" />\n' +
   "    <script type=\"application/ld+json\">" + ld + "</script>\n";
 const cleaned = html.replace(/    <link rel="canonical"[\s\S]*?<\/script>\n/, "");
